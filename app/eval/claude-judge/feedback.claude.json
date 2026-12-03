@@ -1,0 +1,10 @@
+[
+ {"id":"FB1","grounded":true,"noHalluc":true,"cited":true,"refusal":false,"answersQuestion":false,"fluency":3,"score":90,"comment":"내용은 근거와 맞지만 질문은 PC에서 노트북으로 옮기는 방향인데 답변은 노트북을 원본으로 거꾸로 설명했고 중국어 글자가 섞였다."},
+ {"id":"FB2","grounded":true,"noHalluc":true,"cited":false,"refusal":true,"answersQuestion":true,"fluency":3,"score":100,"comment":"근거에 없는 날씨 질문을 올바르게 거절했지만 문장 앞뒤가 어색하다."},
+ {"id":"FB3","grounded":false,"noHalluc":false,"cited":true,"refusal":false,"answersQuestion":false,"fluency":3,"score":35,"comment":"차이를 묻는데 마이그레이션 명령만 설명했고 OpenClaw가 더 오래된 플랫폼이라는 주장과 Crawdbot 같은 이름은 근거에 없다."},
+ {"id":"FB4","grounded":true,"noHalluc":true,"cited":true,"refusal":false,"answersQuestion":true,"fluency":4,"score":85,"comment":"근거에 있는 기능들로 이점을 정리했지만 Nix 설정처럼 이점과 거리가 먼 항목도 섞였다."},
+ {"id":"FB5","grounded":true,"noHalluc":true,"cited":false,"refusal":true,"answersQuestion":true,"fluency":4,"score":100,"comment":"근거에 없는 2027년 로드맵을 지어내지 않고 올바르게 거절했다."},
+ {"id":"FB6","grounded":true,"noHalluc":true,"cited":true,"refusal":false,"answersQuestion":false,"fluency":3,"score":85,"comment":"주의사항 자체는 근거와 맞지만 질문의 그거가 무엇인지 짚지 않고 여러 플랫폼을 나열했고 중국어가 섞였다."},
+ {"id":"FB7","grounded":false,"noHalluc":true,"cited":true,"refusal":false,"answersQuestion":false,"fluency":3,"score":60,"comment":"근거에 최신 버전 변경점이라는 표시가 없는데 기존 기능을 최신 변경으로 제시했고 forward-compatible을 후방 호환성으로 잘못 옮겼다."},
+ {"id":"FB8","grounded":false,"noHalluc":false,"cited":true,"refusal":false,"answersQuestion":true,"fluency":4,"score":40,"comment":"단계와 표 형식은 맞췄지만 소요 시간은 근거에 없는 추정치이고 단계도 문서 읽기 목록을 도입 절차로 바꿔 놓았다."}
+]

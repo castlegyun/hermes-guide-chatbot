@@ -1,0 +1,2814 @@
+[
+ {
+  "gold": "termux#6",
+  "relevant": [
+   "termux#6"
+  ],
+  "section": "Android / Termux > Gateway",
+  "ko": "Android 에서 Termux 내 게이트웨이를 백그라운드 프로세스로 실행하려면 어떻게 해야 합니까?",
+  "en": "How do I run the gateway in a Termux session as a background process on Android?",
+  "answer": "Run the gateway in a background process using the nohup command with hermes gateway run.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "hooks#68",
+  "relevant": [
+   "hooks#66",
+   "hooks#67",
+   "hooks#68",
+   "hooks#69",
+   "hooks#70"
+  ],
+  "section": "Event Hooks > Plugin Hooks > `post_llm_call`",
+  "ko": "`post_llm_call` 훗는 에이전트의 마지막 답변이 나고 사용자가 방해하지 않은 후, 도구를 사용한 회화가 끝난 뒤 방금 처리한 대화 내용을 외부 저장 시스템에 동기화하는 데 사용할 수 있습니까?",
+  "en": "Can the `post_llm_call` hook be used to sync the conversation data just processed into an external memory system after the tool-based conversation ends with the agent's final answer and the user hasn't intervened?",
+  "answer": "It is used for syncing conversation data to an external memory system.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "quickstart#2",
+  "relevant": [
+   "quickstart#2"
+  ],
+  "section": "Hermes Agent Quickstart > Prefer to watch?",
+  "ko": "비디오로 따라 해보고 싶다면 이 페이지를 참고하세요.",
+  "en": "If you prefer to follow along on video, check this page.",
+  "answer": "Onchain AI Garage put together a Masterclass walkthrough of installation, setup, and basic commands — a good companion to this page if you'd rather follow along on video.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 1,
+   "answer": 1,
+   "specific": 1
+  },
+  "keep": false
+ },
+ {
+  "gold": "toolsets-reference#2",
+  "relevant": [
+   "toolsets-reference#2"
+  ],
+  "section": "Toolsets Reference > How Toolsets Work",
+  "ko": "도구셋의 종류와 각각의 예시는 무엇인가요?",
+  "en": "What are the types of toolsets and their respective examples?",
+  "answer": "Toolsets come in three kinds: Core, Composite, and Platform.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "tips#31",
+  "relevant": [
+   "tips#31"
+  ],
+  "section": "Tips & Best Practices > Security > Avoid Windows Encoding Pitfalls",
+  "ko": "테스트나 스크립트에서 파일 작성을 할 때 왜 cp125x 같은 기본 인코딩이 유니코드 오류를 일으키고 어떻게 해결하나요?",
+  "en": "Why do default encodings like cp125x cause UnicodeEncodeError when writing files in tests or scripts on Windows, and how can I fix it?",
+  "answer": "Prefer opening files with an explicit UTF-8 encoding, such as using encoding=\"utf-8\" in Python or setting OutputEncoding to UTF-8 in PowerShell.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "delegation-patterns#2",
+  "relevant": [
+   "delegation-patterns#2"
+  ],
+  "section": "Delegation & Parallel Work > When to Delegate",
+  "ko": "명확하지 않은 질문을 할 때, 하위 에이전트가 'clarify' 명령을 사용할 수 없으므로 직접 대화하거나 다른 방법을 써야 하나요?",
+  "en": "If a subagent cannot use the 'clarify' command for tasks needing user interaction, should I handle that directly.",
+  "answer": "Tasks needing user interaction → subagents can't use `clarify`",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "google-gemini#7",
+  "relevant": [
+   "google-gemini#7",
+   "google-gemini#8"
+  ],
+  "section": "Google Gemini > Configuration > Prefer the Native Endpoint",
+  "ko": "내ative Gemini 엔드포인트가 더 좋다고 하는데, 왜 OpenAI 호환 엔드포인트도 제공되는 거지?",
+  "en": "It says to prefer the native Gemini endpoint, but why is the OpenAI-compatible endpoint also available?",
+  "answer": "The OpenAI-compatible endpoint is still useful when you specifically need OpenAI API compatibility.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "integrations#5",
+  "relevant": [
+   "integrations#5"
+  ],
+  "section": "Integrations > Browser Automation",
+  "ko": "헤르메스는 브라우저 자동화를 위해 어떤 서비스를 지원하나요?",
+  "en": "What cloud or local browser services does Hermes support for automation?",
+  "answer": "Hermes includes full browser automation through `browser_exec` (Python over CDP) for navigating websites, filling forms, and extracting information, with several places the browser can run: Browser Use Cloud, Browserbase, Local Chromium-family CDP, and Local Chromium.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "aws-bedrock#12",
+  "relevant": [
+   "aws-bedrock#12"
+  ],
+  "section": "AWS Bedrock > Configuration > Prompt caching (cachePoint)",
+  "ko": "hermes 가 bedrock converse api 에서 프롬프트 캐싱을 자동으로 적용할 때, 모델 ID 가 허용 목록에 있지 않을 때 캐시 마커를 어떻게 처리하나요?",
+  "en": "when hermes automatically applies prompt caching to the Bedrock Converse API, how are cache markers handled if the model ID is not on the known-good allowlist?",
+  "answer": "markers are only added for models on a known-good allowlist (Anthropic Claude and Amazon Nova model IDs); unknown models default to no cache markers.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "local-ollama-setup#8",
+  "relevant": [
+   "local-ollama-setup#8"
+  ],
+  "section": "Run Hermes Locally with Ollama — Zero API Cost > Step 3: Configure Hermes",
+  "ko": "Hermes 설정 마법사를 어떻게 실행하고, Ollama 로 연결할 때 기본 URL 과 모델 이름을 어떻게 입력해야 하는지 알려주세요.",
+  "en": "How do I run the Hermes setup wizard and what base URL and model name should I enter when connecting it to Ollama?",
+  "answer": "Run the Hermes setup wizard using the command `hermes setup`, then select Custom Endpoint and enter the Base URL `http://localhost:11434/v1` and Model `gemma4:31b`.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "use-mcp-with-hermes#1",
+  "relevant": [
+   "use-mcp-with-hermes#1"
+  ],
+  "section": "Use MCP with Hermes",
+  "ko": "도큐먼트 변경 후 Hermes 를 다시 시작하려면 어떻게 해야 하는지 묻는 질문",
+  "en": "How do I restart Hermes after changing a dependency?",
+  "answer": "After a dependency change, reactivate the checkout and restart Hermes.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "migrate-from-openclaw#17",
+  "relevant": [
+   "migrate-from-openclaw#17"
+  ],
+  "section": "Migrate from OpenClaw > After migration",
+  "ko": "이전 OpenClaw에서 마이그레이션한 후, 메시징 테스트 중 플랫폼 토큰을 이전했다면 게이트웨이를 재시작해야 하는가?",
+  "en": "After migrating from OpenClaw, if I migrated platform tokens for testing messaging, should I restart the gateway?",
+  "answer": "Yes, if you migrated platform tokens, restart the gateway by running `systemctl --user restart hermes-gateway`.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "google-vertex#2",
+  "relevant": [
+   "google-vertex#2"
+  ],
+  "section": "Google Vertex AI > Prerequisites",
+  "ko": "Vertex AI 설정을 할 때 필요한 자격 증명 파일이나 설정 방법은 무엇이냐?",
+  "en": "What credentials or configuration settings are needed to set up Vertex AI?",
+  "answer": "a service-account JSON key file with the `roles/aiplatform.user` role, or Application Default Credentials via `gcloud auth application-default login`",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "pipe-script-output#12",
+  "relevant": [
+   "pipe-script-output#12",
+   "pipe-script-output#13"
+  ],
+  "section": "Pipe Script Output to Messaging Platforms > Does `hermes send` Need the Gateway Running?",
+  "ko": "hermes send 명령이 게이트웨이에서 실행될 때만 작동하는지 궁금해요.",
+  "en": "Does the hermes send command only work when the gateway is running?",
+  "answer": "Usually no.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "acp#13",
+  "relevant": [
+   "acp#13"
+  ],
+  "section": "ACP Host Integration > Host setup > Buzz Desktop",
+  "ko": "Hermes 이 Buzz 에서 자동으로 인식되지 않을 때, PATH 에 hermes-acp 이 등록되어 있는지 확인하고 hermes update 를 실행해야 하는지?",
+  "en": "If Hermes isn't automatically discovered in Buzz, do I need to check if hermes-acp is in my login-shell PATH and run hermes update?",
+  "answer": "If discovery fails, make sure the ACP launcher resolves on a login-shell PATH, and recent installs can use hermes update to add the hermes-acp launcher.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "nous-portal#5",
+  "relevant": [
+   "nous-portal#4",
+   "nous-portal#5"
+  ],
+  "section": "Nous Portal > What's in the subscription > The Nous Tool Gateway",
+  "ko": "Nou Portal 의 구독을 통해 웹 검색, FAL, Browser Use, OpenAI, Modal 등 다섯 개의 별도 계정과 대시보드 없이 하나의 구독으로 모든 도구 연결을 할 수 있나요?",
+  "en": "Can I connect web search, FAL, Browser Use, OpenAI, and Modal accounts through a single subscription without needing five separate signups and dashboards?",
+  "answer": "With the gateway, all of it routes through one subscription.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "profiles#2",
+  "relevant": [
+   "profiles#2",
+   "profiles#3"
+  ],
+  "section": "Profiles: Running Multiple Agents > What are profiles?",
+  "ko": "두 개의 에이전트 프로세스가 동일한 프로필에 동시에 접속할 경우 어떤 문제가 발생하는지 알고 있다.",
+  "en": "What happens if two agent processes point to the same profile simultaneously?",
+  "answer": "Both write memory automatically, and each loads the other's writes into its system prompt at session start.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "desktop-native-signin#6",
+  "relevant": [
+   "desktop-native-signin#6"
+  ],
+  "section": "Desktop Native Sign-In (RFC 8252) > Token lifecycle",
+  "ko": "이 문서에서 인증 토큰과 리프레시 토큰의 수명 차이에 대해 어떻게 설명하는지 확인할 수 있나요?",
+  "en": "How does this passage explain the difference in lifespans between the access token and the refresh token?",
+  "answer": "The access token is short-lived (minutes) while the refresh token is longer-lived and rotating.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "language-packs#3",
+  "relevant": [
+   "language-packs#3"
+  ],
+  "section": "Language Packs > Using a pack",
+  "ko": "어떤 언어팩을 설치하고 설정해야 할까요?",
+  "en": "How do I install and set up a language pack?",
+  "answer": "hermes plugins install https://github.com/teknium1/hermes-lang-pl followed by hermes config set display.language pl",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "image-generation#12",
+  "relevant": [
+   "image-generation#11",
+   "image-generation#12"
+  ],
+  "section": "Image Generation > FAL: GPT Image 2.5",
+  "ko": "FAL 이미지 생성을 사용할 때, 텍스트 입력과 이미지 출력이 받는 비용은 어떻게 계산되는지?",
+  "en": "How is FAL image generation billed when using text input and image output?",
+  "answer": "FAL bills by tokens, not a fixed image price: $5/M text input, $1.25/M cached text input, $10/M text output, $8/M image input, $2/M cached image input, and $30/M image output, rounded up to $0.0001 per request.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "heartbeat#2",
+  "relevant": [
+   "heartbeat#2"
+  ],
+  "section": "Session Heartbeats > Heartbeats you already set",
+  "ko": "아래에서 구해진 순환이 멈추게 하려면 무엇을 해야 할까요?",
+  "en": "What do I do to stop a scheduled loop that has already been set below?",
+  "answer": "You can use the commands /loop pause, /loop resume, and /loop stop.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "bluebubbles#17",
+  "relevant": [
+   "bluebubbles#17"
+  ],
+  "section": "BlueBubbles (iMessage) > Private API",
+  "ko": "Private API 는 Tapback 반응, 타이핑 표시, 읽음 수신, 주소로 새 채팅 생성 등에는 필요하지만 기본 메세징도 작동 합니다. 그러나 로그인된 사용자 화면에 BlueBubbles 앱이 실제로 실행 중인지 확인해야 합니다.",
+  "en": "Some features like Tapback reactions, typing indicators, read receipts, and creating new chats by address require the BlueBubbles Private API. However, basic messaging still works without it, but you must ensure the BlueBubbles app is running in the foreground for the logged-in user on macOS.",
+  "answer": "Basic text messaging and media work without the Private API, provided the BlueBubbles app is running in the foreground for the logged-in user.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": false
+ },
+ {
+  "gold": "tools-reference#9",
+  "relevant": [
+   "tools-reference#9",
+   "tools-reference#10",
+   "tools-reference#11"
+  ],
+  "section": "Built-in Tools Reference > `connections` toolset",
+  "ko": "이 도구가 외부 앱에 연결할 때 사용하는 관리형 커넥터와 로컬 MCP 서버를 어떻게 구분하며, 각각의 예시는 무엇인가요?",
+  "en": "How does the connections tool distinguish between managed connectors and local MCP servers, and what are their respective examples?",
+  "answer": "A target is a managed connector authorized through the Nous gateway or a local MCP server an entry in mcp_servers.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "memory#24",
+  "relevant": [
+   "memory#24",
+   "memory#25"
+  ],
+  "section": "Persistent Memory > Learning Journey (`/journey`)",
+  "ko": "Hermes의 학습 여정 (journey) 명령어를 통해 무엇을 볼 수 있을까?",
+  "en": "What can be seen by using the 'journey' command in Hermes?",
+  "answer": "The learning journey is a timeline view of everything Hermes has learned — saved skills and memory entries plotted over time.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "delegation#4",
+  "relevant": [
+   "delegation#4"
+  ],
+  "section": "Subagent Delegation > Approvals from background children",
+  "ko": "어떤 명령을 승인해야 하는지 백그라운드에서 승인 요청이 떠도 채팅창에 표시되는지, 그리고 명령이 완료될 때까지 승인 요청이 남아있는지, 그리고 승인 요청을 취소하는 방법은 무엇인가요?",
+  "en": "If a background child asks for approval for a command after the parent's turn ends, does the approval request appear in the chat, and does it remain answerable until the parent finishes? How do I withdraw the open prompts for the child?",
+  "answer": "A background child that needs approval for a command after the parent's turn has ended still asks in the chat the parent was started from, and stopping the child (/stop), resetting the session (/new) or the child finishing withdraws its open prompts.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "tts#22",
+  "relevant": [
+   "tts#22",
+   "tts#23",
+   "tts#24",
+   "tts#25"
+  ],
+  "section": "Voice & TTS > Text-to-Speech > Warm-up and unload via speech toggles (local engines)",
+  "ko": "음성 모드를 켤 때 첫 번째 말로 출력되는 답변이 모든 모델 로딩과 음성 파일 다운로드를 위한 시끄러운 시간을 의미하는지?",
+  "en": "Does the first spoken reply after turning speech on account for the entire model loading and voice download time?",
+  "answer": "the first spoken reply after you turn speech on pays the whole model load — and on a fresh install the voice download",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "tools#21",
+  "relevant": [
+   "tools#20",
+   "tools#21"
+  ],
+  "section": "Tools & Toolsets > Background Process Management",
+  "ko": "화면 전체를 차지하는 프로세스를 백그라운드에서 실행할 때 & 기호를 제거하면 어떻게 되나요?",
+  "en": "What happens if I remove the & symbol when running a foreground process that occupies the whole screen as a background job?",
+  "answer": "The command runs as background=true with the & removed, and the result carries an auto_backgrounded note with the session_id.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "lsp#4",
+  "relevant": [
+   "lsp#2",
+   "lsp#3",
+   "lsp#4"
+  ],
+  "section": "LSP — Semantic Diagnostics > When LSP runs",
+  "ko": "LSP 진단이 여전히 버그를 보고하는지 확인하려면 어떻게 해야 합니까?",
+  "en": "How do I check if LSP diagnostics still report the bug?",
+  "answer": "If the same file is edited again before its check finishes, the newer check runs against the older edit's baseline. Errors the first edit introduced are still reported unless the second edit fixed them.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "learning-path#1",
+  "relevant": [
+   "learning-path#1"
+  ],
+  "section": "Learning Path",
+  "ko": "초보 사용자가 Hermes Agent 을 처음 설치하고 시작하려면 무엇을 읽어야 하나요?",
+  "en": "If I am a new user installing Hermes Agent for the first time, where should I start?",
+  "answer": "begin with the Installation guide and then run through the Quickstart",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "plugins#66",
+  "relevant": [
+   "plugins#65",
+   "plugins#66",
+   "plugins#67",
+   "plugins#68"
+  ],
+  "section": "Plugins > Managing plugins > Running plugins out of process (`plugins.isolation`)",
+  "ko": "다중 프로파일 게이트웨이에서 각 프로파일은 별도의 웹소켓 라우트를 어떻게 처리하나요?",
+  "en": "How does each profile handle its own websocket routes in a multi-profile gateway?",
+  "answer": "On a gateway serving several profiles, every profile other than the one the gateway started with runs its own dashboard plugins in its own plugin host, whatever its plugins.isolation says: another profile's plugin code never runs inside the gateway.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "import-from-other-agents#9",
+  "relevant": [
+   "import-from-other-agents#8",
+   "import-from-other-agents#9"
+  ],
+  "section": "Import from Other Agents > What gets imported > Grok Bot",
+  "ko": "Grok Bot 에서 코피를 재개하려면 어떻게 해야 합니까?",
+  "en": "How do I resume the paused Grok Bot copy?",
+  "answer": "turn it off in Grok Bot, then `hermes cron resume `",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "dingtalk#1",
+  "relevant": [
+   "dingtalk#1"
+  ],
+  "section": "DingTalk",
+  "ko": "DingTalk 가 현재 Hermes Labs 플러그인인 이유는 무엇인가요?",
+  "en": "Why is DingTalk now a Hermes Labs plugin?",
+  "answer": "DingTalk is now a Hermes Labs plugin built by Nous Research, not supported, and likely not maintained going forward.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 3,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": false
+ },
+ {
+  "gold": "web-dashboard#24",
+  "relevant": [
+   "web-dashboard#23",
+   "web-dashboard#24"
+  ],
+  "section": "Hermes Web Dashboard > Pages > Sessions",
+  "ko": "메모장 탭에 있는 세션을 어떻게 필터링할 수 있나요?",
+  "en": "How can I filter sessions in the Notebook tab?",
+  "answer": "The Chats tab (the default) shows human conversations and hides automation noise, while Automation shows only automation sessions and All shows everything.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 1,
+   "answer": 0,
+   "specific": 1
+  },
+  "keep": false
+ },
+ {
+  "gold": "git-worktrees#4",
+  "relevant": [
+   "git-worktrees#4"
+  ],
+  "section": "Git Worktrees > Quick Start: Creating a Worktree > Manually with git",
+  "ko": "git worktree 명령어로 hermes 실험을 시작하려면 어떤 단계를 따라야 하나요?",
+  "en": "What steps should I follow to start Hermes with the hermes-experiment feature branch using the git worktree command?",
+  "answer": "Create a new worktree with `git worktree add ../repo-feature feature/hermes-experiment` from the main repo root, then `cd` into `../repo-feature` and run `hermes`.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "cron-script-only#2",
+  "relevant": [
+   "cron-script-only#1",
+   "cron-script-only#2"
+  ],
+  "section": "Script-Only Cron Jobs (No LLM)",
+  "ko": "스크립트 기반 크론 작업은 LLM 호출 없이 실행되는데, 어떻게 작동하고 스크립트에서 알림을 발생시키는 방식은 무엇인가요?",
+  "en": "How do script-based cron jobs work without an LLM call, and how does a script decide whether to send an alert?",
+  "answer": "For script jobs, the script itself decides whether to alert: emitting output sends a message, while emitting nothing results in a silent tick.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "cli#1",
+  "relevant": [
+   "cli#1"
+  ],
+  "section": "CLI Interface",
+  "ko": "Hermes Agent CLI 가 웹 인터페이스가 아닌 터미널 인터페이스라는 점을 명확히 해달라고.",
+  "en": "Please clarify that the Hermes Agent CLI is a terminal interface and not a web interface.",
+  "answer": "Hermes Agent's CLI is a full terminal user interface (TUI) — not a web UI.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": false
+ },
+ {
+  "gold": "google_chat#12",
+  "relevant": [
+   "google_chat#11",
+   "google_chat#12",
+   "google_chat#13"
+  ],
+  "section": "Google Chat > Step 9: Configure Hermes",
+  "ko": "프로필마다 자생적으로 .env 파일에 GOOGLE_CHAT_SERVICE_ACCOUNT_JSON 을 지정해야 하느냐?",
+  "en": "Does each profile need to explicitly set GOOGLE_CHAT_SERVICE_ACCOUNT_JSON in its own .env file?",
+  "answer": "put GOOGLE_CHAT_SERVICE_ACCOUNT_JSON in that profile's .env",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "wake-word#7",
+  "relevant": [
+   "wake-word#5",
+   "wake-word#6",
+   "wake-word#7"
+  ],
+  "section": "Wake Word > Engines",
+  "ko": "Porcupine 의 기본 키워드는 'jarvis' 이지만 'hey hermes' 가 아니야. 이를 변경하려면 .ppn 파일을 제공하거나 내장 키워드를 선택해야 해. 접속 키를 console.picovoice.ai 에서 받아서 .env 파일에 PORCUPINE_ACCESS_KEY 로 저장해.",
+  "en": "Porcupine's default keyword is 'jarvis' instead of 'hey hermes'. To change it, provide a custom '.ppn' model or select a built-in keyword. Get an access key from console.picovoice.ai and store it as 'PORCUPINE_ACCESS_KEY' in your profile's '.env' file.",
+  "answer": "Get an access key at console.picovoice.ai and store PORCUPINE_ACCESS_KEY in your profile's .env",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": false
+ },
+ {
+  "gold": "matrix#58",
+  "relevant": [
+   "matrix#58"
+  ],
+  "section": "Matrix > Security",
+  "ko": "화합스 에이전트 배포를 안전하게 설정하려면 어떤 설정을 반드시 설정해야 하는지?",
+  "en": "What settings must always be configured to securely deploy the Hermes Agent?",
+  "answer": "Always set `MATRIX_ALLOWED_USERS` and, for shared/private deployments, `MATRIX_ALLOWED_ROOMS`.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "configuring-models#35",
+  "relevant": [
+   "configuring-models#35",
+   "configuring-models#36"
+  ],
+  "section": "Configuring Models > Alternative methods > `hermes model` subcommand",
+  "ko": "모델을 변경할 때 OAuth 로그인이나 API 키 입력 후 구체적인 모델을 선택하는 방식은 어떻게 되나요?",
+  "en": "How does the process of selecting a specific model after OAuth login or API key entry work when switching models?",
+  "answer": "`hermes model` walks you through picking a provider, authenticating, and then choosing a specific model from that provider's curated catalog.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "security#76",
+  "relevant": [
+   "security#76",
+   "security#77"
+  ],
+  "section": "Security > MCP Credential Handling > SSRF Protection > Intentionally allowing private URLs",
+  "ko": "가상 에이전트가 로컬 네트워크에 임의의 프롬프트 주입된 URL을 쏘는 것이 볼 수 있는 위험이 있는 환경에서만 허용해야 하는 보안 설정은 무엇인가요?",
+  "en": "What security setting should only be enabled on machines where running arbitrary prompt-injected URLs against the local network is an acceptable risk, allowing access to private/internal URLs?",
+  "answer": "The global opt-out setting is `security: allow_private_urls: true`",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "messaging-buzz#11",
+  "relevant": [
+   "messaging-buzz#11"
+  ],
+  "section": "Buzz > Mentions, channels, and DMs",
+  "ko": "공유 채널에서 헤르미스 에이전트가 응답하는 방법은 무엇인가요?",
+  "en": "How does the Hermes agent respond in shared channels?",
+  "answer": "In shared channels the agent only responds when addressed — by @name, its npub, or its hex pubkey.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "webhook-github-pr-review#14",
+  "relevant": [
+   "webhook-github-pr-review#14"
+  ],
+  "section": "Automated GitHub PR Comments with Webhooks > Security notes",
+  "ko": "공기 노출 시 안전한 실행 환경은 무엇이어야 하나요?",
+  "en": "When exposed to the public internet, what secure environment should be used to run the gateway?",
+  "answer": "Run the gateway in a sandboxed environment (Docker, VM) when exposed to the public internet.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "use-voice-mode-with-hermes#22",
+  "relevant": [
+   "use-voice-mode-with-hermes#22"
+  ],
+  "section": "Use Voice Mode with Hermes > Required Discord permissions",
+  "ko": "허MES 아게트에서 음성 모드 사용 시 필요한 디스코드 권한과 의도 설정, 그리고 음성 접속/이탈 명령어는 무엇인가요?",
+  "en": "What are the required Discord permissions and intents needed for using Voice Mode in Hermes, and what are the commands to join or leave voice channels?",
+  "answer": "The bot needs Connect, Speak, and preferably Use Voice Activity permissions, along with Presence Intent, Server Members Intent, and Message Content Intent, then use /voice join, /voice leave, or /voice status.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "cli-commands#126",
+  "relevant": [
+   "cli-commands#126",
+   "cli-commands#127",
+   "cli-commands#128"
+  ],
+  "section": "CLI Commands Reference > `hermes curator`",
+  "ko": "hermes curator이 스킬을 유지 관리하는 방식은 어떻게 되나요?",
+  "en": "How does hermes curator manage skills?",
+  "answer": "The curator is an auxiliary-model background task that periodically reviews agent-created skills, prunes stale ones, consolidates overlaps, and archives obsolete skills.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "installation#5",
+  "relevant": [
+   "installation#2",
+   "installation#3",
+   "installation#4",
+   "installation#5"
+  ],
+  "section": "Installation > Quick Install > Desktop packages on macOS, Windows, and Linux",
+  "ko": "macOS에서 Hermes Desktop 설치하려면 어떤 버전이 필요하며, 지원되지 않는 상황은 무엇인가요?",
+  "en": "What macOS version is required to install Hermes Desktop, and which older Macs or macOS versions are not supported?",
+  "answer": "The macOS Desktop Bundle requires macOS 13 Ventura or later on Apple Silicon (arm64), while Intel (x86_64) Macs and macOS 12 Monterey or earlier are not supported and require the CLI/source installer.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "personality#5",
+  "relevant": [
+   "personality#5"
+  ],
+  "section": "Personality & SOUL.md > What should go in SOUL.md?",
+  "ko": "SOUL.md 파일에 어떤 내용을 담아야 하나?",
+  "en": "What content should be included in SOUL.md?",
+  "answer": "Use it for durable voice and personality guidance, such as: tone, communication style, level of directness, default interaction style, what to avoid stylistically, how Hermes should handle uncertainty, disagreement, or ambiguity",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "subscription-proxy#1",
+  "relevant": [
+   "subscription-proxy#1"
+  ],
+  "section": "Subscription Proxy",
+  "ko": "외부 앱이 허메스의 구독 기반 모델을 어떻게 사용할 수 있는가요?",
+  "en": "How can external apps use the Hermes subscription-based model?",
+  "answer": "The subscription proxy is a local HTTP server that lets external apps use your Hermes-managed provider subscription as their LLM endpoint.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "a2a#8",
+  "relevant": [
+   "a2a#8"
+  ],
+  "section": "A2A (Agent-to-Agent) > Security model",
+  "ko": "로컬에서 허메스 에이전트가 외부 네트워크에 노출되려면 어떤 설정이 필요합니까?",
+  "en": "What settings are required to expose the Hermes agent to the external network from localhost?",
+  "answer": "Remote exposure requires a bearer token and an explicit A2A_HOST.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "profile-commands#15",
+  "relevant": [
+   "profile-commands#15"
+  ],
+  "section": "Profile Commands Reference > `hermes profile migrate-identity`",
+  "ko": "리눅스 게이트웨이에서 세션 신원 마이그레이션을 다시 시도할 수 있는지?",
+  "en": "Can I retry the session identity migration on a Linux gateway?",
+  "answer": "Run it if hermes profile rename warned that the live gateway could not migrate session identity",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "line#3",
+  "relevant": [
+   "line#3"
+  ],
+  "section": "LINE > Step 1: Create a LINE Messaging API channel",
+  "ko": "LINE 개발자 콘솔에서 메시지 API 채널을 만들고, 기본 설정 탭에서 채널 비밀키를 복사한 뒤, 메시지 API 탭에서 채널 액세스 토큰을 발급받았다.",
+  "en": "Create a LINE Messaging API channel in the LINE Developers Console, copy the Channel secret from the Basic settings tab, then issue and copy the Channel access token from the Messaging API tab.",
+  "answer": "Create a Provider, then a Messaging API channel; copy the Channel secret and issue the Channel access token (long-lived).",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 3,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": false
+ },
+ {
+  "gold": "azure-foundry#2",
+  "relevant": [
+   "azure-foundry#2"
+  ],
+  "section": "Microsoft Foundry > Prerequisites",
+  "ko": "Microsoft Foundry 리소스에서 API 키나 RBAC 역할을 어떻게 설정해야 하는지?",
+  "en": "How should I set up an API key or RBAC role in a Microsoft Foundry resource?",
+  "answer": "Either an API key (from the Azure Portal under \"Keys and Endpoint\") or the Azure AI User RBAC role on the Foundry resource if you plan to use Microsoft Entra ID.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "kanban-worker-lanes#18",
+  "relevant": [
+   "kanban-worker-lanes#15",
+   "kanban-worker-lanes#16",
+   "kanban-worker-lanes#17",
+   "kanban-worker-lanes#18"
+  ],
+  "section": "Kanban worker lanes > Failure modes the dispatcher handles",
+  "ko": "부모가 중간에 다시 열렸거나 링크가 실행 중인 자식의 거절보다 앞날 때",
+  "en": "when the parent reopened mid-run or the link predates the running-child refusal",
+  "answer": "the parent reopened mid-run, or the link predates the running-child refusal",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 4,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": false
+ },
+ {
+  "gold": "loops#2",
+  "relevant": [
+   "loops#2"
+  ],
+  "section": "Recurring Loops > When to use it",
+  "ko": "외부 상태 (예: 배포, CI 작업, 대기열) 를 감시하거나, 테스트 실패 시 자동으로 재실행하는 반복 작업을 할 때 /loop 을 언제 사용해야 하나요?",
+  "en": "When should I use /loop to watch external state like deployments or CI runs, or to automatically rerun tests until they pass?",
+  "answer": "When the work should run unattended — overnight, on a real schedule, surviving restarts of your terminal — use a cron job instead.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "managed-scope#1",
+  "relevant": [
+   "managed-scope#1"
+  ],
+  "section": "Managed Scope",
+  "ko": "관리자 범위가 설정되지 않으면, 표준 사용자가 API 기본 URL 을 공유할 수 있을까?",
+  "en": "If a managed scope is not present, can a standard user share a base API URL?",
+  "answer": "Managed scope lets an administrator push a baseline of configuration and secrets that a standard (non-root) user cannot override.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "checkpoints-and-rollback#1",
+  "relevant": [
+   "checkpoints-and-rollback#1"
+  ],
+  "section": "Checkpoints and /rollback",
+  "ko": "화스 에이전트가 파괴적 작업을 수행하기 전에 자동으로 프로젝트의 스냅샷을 찍고 필요시 복구할 수 있는 체점 기능은 어떻게 활성화할 수 있나요?",
+  "en": "How can I enable the checkpoints feature in the Hermes Agent that automatically snapshots my project before destructive operations and allows me to restore it with a single command?",
+  "answer": "Enable checkpoints per-session with `--checkpoints` or enable globally in `~/.hermes/config.yaml` by setting `checkpoints.enabled: true`.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "tool-gateway#6",
+  "relevant": [
+   "tool-gateway#6"
+  ],
+  "section": "Nous Tool Gateway > Eligibility",
+  "ko": "유료 구독 플랜을 업그레이드해야 도구 게이트웨이 기능을 사용할 수 있습니까?",
+  "en": "Do I need to upgrade to a paid plan to use the Tool Gateway feature?",
+  "answer": "The Tool Gateway is a paid-subscription feature. Upgrade your plan to unlock the gateway.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "skills#46",
+  "relevant": [
+   "skills#45",
+   "skills#46"
+  ],
+  "section": "Skills System > Agent-Managed Skills (skill_manage tool) > What a skill entry looks like",
+  "ko": "skill_manage 도구가 SKILL.md 파일과 참조 파일에 대해 어떤 경고 규칙을 가지고 있는지 궁금해.",
+  "en": "What warning rules does the skill_manage tool have for the SKILL.md file and reference files?",
+  "answer": "The tool checks for three rules: incident-log-shape, references-sprawl (more than 60 reference files), and oversized-body (a SKILL.md body past ~24k chars).",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "overview#5",
+  "relevant": [
+   "overview#5"
+  ],
+  "section": "Features Overview > Integrations",
+  "ko": "기존 메모리 시스템보다 더 세밀한 사용자 모델링과 개인화를 위해 제 3 자 메모리 백엔드를 추가하는 방법은 무엇인가요?",
+  "en": "How do I add a third-party memory backend for more granular user modeling and personalization beyond the built-in memory system?",
+  "answer": "You can plug in external memory backends like Honcho, Hindsight, Supermemory, Mem0, OpenViking, Holographic, and the Hermes Labs ByteRover and RetainDB plugins from the plugin catalog.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "email#16",
+  "relevant": [
+   "email#14",
+   "email#15",
+   "email#16",
+   "email#17"
+  ],
+  "section": "Email > Access Control",
+  "ko": "제물통이 인증을 켭다 하면 authserv_id 가 필요해. 그 값이 구하는 법?",
+  "en": "If sender authentication is on, authserv_id is required. How can I find that value?",
+  "answer": "To find the value, open a message your server delivered and copy the token before the first ; of the topmost Authentication-Results header.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "secure-hermes-on-a-work-machine#1",
+  "relevant": [
+   "secure-hermes-on-a-work-machine#1"
+  ],
+  "section": "Running Hermes on a Personal or Work Machine",
+  "ko": "개인용 노트북이나 회사 관리 워크스테이션에서 에이전트를 실행할 때 안전 설정은 어떻게 되는지?",
+  "en": "What is the safe configuration for running an agent on a personal laptop or employer-managed workstation?",
+  "answer": "Hermes ships secure-by-default, with a defense-in-depth model covering command approval, file-write safety, and credential handling.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "onepassword#15",
+  "relevant": [
+   "onepassword#15"
+  ],
+  "section": "1Password > Security notes",
+  "ko": "해시드 1Password 토클을 환경 변수로 저장할 때, 왜 `config.yaml` 대신 `~/.hermes/.env` 파일을 사용해야 하는지?",
+  "en": "Why should I store the hashed 1Password token in `~/.hermes/.env` instead of `config.yaml`?",
+  "answer": "A 1Password service-account token can read every secret the account has access to. Store it in `~/.hermes/.env` (not `config.yaml`), and revoke + regenerate from 1Password if it leaks.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "secrets#1",
+  "relevant": [
+   "secrets#1"
+  ],
+  "section": "Secrets",
+  "ko": "Hermes 다중 비밀 관리 시스템을 어떻게 설정하나요?",
+  "en": "How do I configure Hermes with multiple secret manager systems?",
+  "answer": "Hermes can pull API keys from external secret managers at process startup instead of storing them in ~/.hermes/.env.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "session-storage-recovery#2",
+  "relevant": [
+   "session-storage-recovery#2"
+  ],
+  "section": "Session Storage Recovery > The fix in three steps",
+  "ko": "프로필별로 Hermes 프로세스를 어떻게 감지하고 정지할 수 있나요?",
+  "en": "How can I identify and stop Hermes processes by profile?",
+  "answer": "Use the 'hermes gateway stop' command with the '-p <profile>' flag to add a named profile.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "slack#41",
+  "relevant": [
+   "slack#41"
+  ],
+  "section": "Slack > Configuration Options > Session Isolation",
+  "ko": "공유 채널에서 여러 사람이 허미스와 대화할 때 각각의 대화 기록과 컨텍스트가 분리되어 있는지를 확인하는 방법은 무엇인가요?",
+  "en": "How do I check if each person getting Hermes in a shared channel gets their own isolated conversation session?",
+  "answer": "When `group_sessions_per_user` is set to `true` (the default), each user in a shared channel gets their own isolated conversation session.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "automation-blueprints-catalog#2",
+  "relevant": [
+   "automation-blueprints-catalog#2"
+  ],
+  "section": "Automation Blueprints Catalog > Blueprints from plugins",
+  "ko": "플러그인에서 만든 빔플린의 키는 플러그인 이름으로 시작합니다. 예를 들어 팀워크 도구의 스탠다업은 /blueprint teamtools:standup 로 표시됩니다.",
+  "en": "Blueprints created from plugins have keys prefixed with the plugin's name, so a blueprint like the teamtools standup appears as /blueprint teamtools:standup.",
+  "answer": "Blueprints from plugins have keys prefixed with the plugin name.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": false
+ },
+ {
+  "gold": "windows-native#31",
+  "relevant": [
+   "windows-native#31"
+  ],
+  "section": "Windows (Native) Guide > Uninstall",
+  "ko": "hermes uninstall 명령어가 데이터 백업 없이 앱 파일을 모두 삭제하나요?",
+  "en": "Does the hermes uninstall command delete all app files without making a backup?",
+  "answer": "For source installs, the uninstaller removes owned launchers, service entries, and application files.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "mcp-config-reference#25",
+  "relevant": [
+   "mcp-config-reference#25"
+  ],
+  "section": "MCP Config Reference > Tool naming > Name sanitization",
+  "ko": "서버나 도구 이름에 포함되는 부호 (하이픈, 점, 공백 등) 를 등록 시 어떻게 처리하나요?",
+  "en": "How are symbols like hyphens, dots, and spaces in server or tool names handled during registration?",
+  "answer": "Any character that is not a letter, digit, or underscore is replaced with an underscore before registration.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "credential-pools#9",
+  "relevant": [
+   "credential-pools#9",
+   "credential-pools#10",
+   "credential-pools#11"
+  ],
+  "section": "Credential Pools > Rotation Strategies",
+  "ko": "만ually 인증된 자격 증명 (manual credentials) 이 자동 생성된 자격 증명 (seeded credentials) 보다 우선순위로 표시될 때, auth add --priority 명령이 어떻게 작용하는지 설명해 주세요.",
+  "en": "How does the `auth add --priority` command work when manually created credentials are displayed ahead of seeded credentials due to priority rules?",
+  "answer": "The `auth add --priority` command places an existing entry updated by reauthentication.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "qqbot#1",
+  "relevant": [
+   "qqbot#1"
+  ],
+  "section": "QQ Bot",
+  "ko": "QQ Bot 게이트웨이 플랫폼이 더 이상 헤르메스 코어에 포함되지 않았을 때, 그것을 찾는 방법은 무엇인가요?",
+  "en": "What happens if I search for the QQ Bot gateway platform no longer being part of Hermes core?",
+  "answer": "It ships as the official `qqbot` plugin in NousResearch/hermes-official-plugins",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 1,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": false
+ },
+ {
+  "gold": "irc#1",
+  "relevant": [
+   "irc#1"
+  ],
+  "section": "IRC",
+  "ko": "hermes gateway setup 명령어를 실행하면 IRC 설정에 대한 안내가 나오나요?",
+  "en": "Does running the command 'hermes gateway setup' provide a guided walkthrough for setting up IRC?",
+  "answer": "Run `hermes gateway setup` and pick IRC for a guided walk-through.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "teams-meetings#1",
+  "relevant": [
+   "teams-meetings#1"
+  ],
+  "section": "Teams Meetings",
+  "ko": "Hermes 에서 Microsoft Graph 의 미팅 이벤트를 수집하고, 필요에 따라 녹화파일과 음성인식(STT)으로 전환하여 구조화된 요약문을 제공하는 Teams 미팅 파이프라인을 어떻게 설정해야 하나요?",
+  "en": "How do I set up the Teams meeting pipeline in Hermes to ingest Microsoft Graph meeting events, fetch transcripts first, and fall back to recordings plus STT to deliver a structured summary?",
+  "answer": "Use the Teams meeting pipeline when you want Hermes to ingest Microsoft Graph meeting events, fetch transcripts first, fall back to recordings plus STT when needed, and deliver a structured summary to downstream sinks.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "sessions#3",
+  "relevant": [
+   "sessions#3",
+   "sessions#4"
+  ],
+  "section": "Sessions > How Sessions Work > Authenticated gateway session access and attribution",
+  "ko": "동일 게이트웨이 프로필의 인증된 오퍼레이터들이 다른 인증 방법으로 생성된 지역 CLI, TUI, 또는 데스크톱 세션에 연결할 수 있는가?",
+  "en": "Can verified operators of the same gateway profile attach to canonical local CLI, TUI, or Desktop sessions created through another operator authentication method?",
+  "answer": "Verified operators of the same gateway profile can attach to canonical local CLI, TUI, or Desktop sessions created through another operator authentication method.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "yuanbao#1",
+  "relevant": [
+   "yuanbao#1"
+  ],
+  "section": "Yuanbao",
+  "ko": "유엔바오 도구를 어떻게 사용해야 할까요?",
+  "en": "How should I use the Yuanbao tools?",
+  "answer": "The full setup guide is located in NousResearch/hermes-labs-plugins.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "mcp#78",
+  "relevant": [
+   "mcp#75",
+   "mcp#76",
+   "mcp#77",
+   "mcp#78"
+  ],
+  "section": "MCP (Model Context Protocol) > Tool costs and spend limits",
+  "ko": "서버가 제공하는 툴 이름이 아닌 헤르미스의 표시 접미사가 복사되어 있는 경우 연결 시 경고가 발생하며, 호환성을 위해 해당 서버의 고유 툴 이름을 사용해야 하는가?",
+  "en": "If a typo or Hermes' 'mcp' display prefix is used instead of the server's own tool names, will a warning be issued at connect time, requiring the use of the server's genuine tool names?",
+  "answer": "use the server's own tool names.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "remote-config#4",
+  "relevant": [
+   "remote-config#4",
+   "remote-config#5"
+  ],
+  "section": "Remote Config > What changes",
+  "ko": "허MES 에이전트가 로컬 파일 설정을 사용하거나 기본값으로 회귀할 수 있는지, 그리고 설정이 어떻게 동기화되는지 궁금해.",
+  "en": "Does Hermes agent use local file settings or fall back to defaults, and how are settings synchronized?",
+  "answer": "No local config file; it never falls back to a local file or to defaults.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "context-references#11",
+  "relevant": [
+   "context-references#11"
+  ],
+  "section": "Context References > Interaction with Context Compression",
+  "ko": "매우 큰 파일일 때, @file: 명령어를 사용하여 관련 섹션만 주입하는 것이 좋을까요?",
+  "en": "For very large files, is it better to use line ranges with the @file: command to inject only relevant sections?",
+  "answer": "For very large files, consider using line ranges (e.g., @file:main.py:100-200) to inject only relevant sections",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "providers#85",
+  "relevant": [
+   "providers#85",
+   "providers#86",
+   "providers#87",
+   "providers#88"
+  ],
+  "section": "LLM and Model Providers > Custom & Self-Hosted LLM Providers > Context Length Detection",
+  "ko": "모델의 맥락 윈도우와 출력 제한이 어떻게 다른지 그리고 Hermes 에서 모델 설정을 수정할 때 주의해야 할 점은 무엇인가요?",
+  "en": "How do context windows and output limits differ, and what should I be careful about when configuring model settings in Hermes?",
+  "answer": "Context windows and output limits are different; context length includes both input and output tokens, while output limits govern a single generated response, not the conversation history.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "built-in-plugins#11",
+  "relevant": [
+   "built-in-plugins#11"
+  ],
+  "section": "Built-in Plugins > Currently shipped > Langfuse (moved to the plugin catalog)",
+  "ko": "Langfuse 트레이싱이 이제 Hermes 에 내장되지 않았나요? 어떻게 설치하고 설정해야 하나요?",
+  "en": "Is Langfuse tracing no longer bundled with Hermes? How can I install and set it up?",
+  "answer": "Langfuse tracing is no longer bundled with Hermes. It ships as the official `langfuse` catalog plugin, with the same hooks, `HERMES_LANGFUSE_*` environment variables and capture modes.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "curator#11",
+  "relevant": [
+   "curator#10",
+   "curator#11"
+  ],
+  "section": "Curator > CLI",
+  "ko": "어떤 기술이 현재 아카이브에 저장되어 있는지 확인하는 방법을 알려주.",
+  "en": "How can I check which skills are currently stored in the archive.",
+  "answer": "Use the command: hermes curator list-archived",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "multi-connection-desktop#7",
+  "relevant": [
+   "multi-connection-desktop#7",
+   "multi-connection-desktop#8"
+  ],
+  "section": "Connecting Desktop to Many Hermes Instances > Organizing session groups",
+  "ko": "유드스크립트에서 여러 게이트웨이와 프로필을 그룹화하여 관리하는 방법을 알려주세요.",
+  "en": "How can I organize multiple gateways and profiles into groups in the YDScript?",
+  "answer": "In the Sessions sidebar's view menu, choose Gateway & profile while viewing all profiles.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 1,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": false
+ },
+ {
+  "gold": "microsoft-graph-app-registration#3",
+  "relevant": [
+   "microsoft-graph-app-registration#3"
+  ],
+  "section": "Register a Microsoft Graph Application > Step 1: Create the App Registration",
+  "ko": "하트리스 팀 미팅 파이프라인을 위한 Microsoft Graph 애플리케이션을 등록하려면 steps 을 어떻게 따라야 하나요?",
+  "en": "What are the steps to register a Microsoft Graph application named Hermes Teams Meeting Pipeline?",
+  "answer": "Sign in to entra.microsoft.com, navigate to Identity → Applications → App registrations, click New registration, fill in the required details, click Register, and then copy the Application (client) ID and Directory (tenant) ID.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "code-execution#3",
+  "relevant": [
+   "code-execution#3"
+  ],
+  "section": "Code Execution > When the Agent Uses This",
+  "ko": "코드 실행을 어떻게 사용할 수 있나요?",
+  "en": "How can the agent use code execution?",
+  "answer": "The agent uses `execute_code` when there are 3+ tool calls with processing logic between them, bulk data filtering or conditional branching, or loops over results.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "weixin#2",
+  "relevant": [
+   "weixin#2"
+  ],
+  "section": "Weixin (WeChat) > Install",
+  "ko": "hermes plugins install weixin을 어떻게 입력하면 되나요?",
+  "en": "How do I run the command 'hermes plugins install weixin'?",
+  "answer": "To reinstall the weixin plugin, run 'hermes plugins install weixin'.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "faq#50",
+  "relevant": [
+   "faq#49",
+   "faq#50"
+  ],
+  "section": "FAQ & Troubleshooting > Workflows & Patterns > Using different models for different tasks (multi-model workflows)",
+  "ko": "모델을 자주 변경할 때 채팅 기록이 처음부터 다시 읽이는 이유는 무엇인가요?",
+  "en": "Why does the chat conversation get re-read from the beginning every time I switch models?",
+  "answer": "Each /model switch resets the prompt cache because the cache key includes the model.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "credential-vault#5",
+  "relevant": [
+   "credential-vault#5"
+  ],
+  "section": "Passwords & Logins > Two-factor codes",
+  "ko": "2FA 설정 시 어떻게 처리되는지 설명해주세요.",
+  "en": "How are 2FA settings handled?",
+  "answer": "Hermes generates the current code and enters it, or handles passkeys, hardware keys, and app approvals by telling the user to complete them on their device and waiting for the page to move on.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "extending-the-dashboard#54",
+  "relevant": [
+   "extending-the-dashboard#54",
+   "extending-the-dashboard#55",
+   "extending-the-dashboard#56"
+  ],
+  "section": "Extending the Dashboard > Troubleshooting",
+  "ko": "내 테마가 픽어에 표시되지 않을 때 해결 방법은?",
+  "en": "What should I do if my theme doesn't appear in the picker?",
+  "answer": "Check that the file is in ~/.hermes/dashboard-themes/ and ends in .yaml or .yml. Refresh the page.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "honcho#16",
+  "relevant": [
+   "honcho#13",
+   "honcho#14",
+   "honcho#15",
+   "honcho#16",
+   "honcho#17",
+   "honcho#18",
+   "honcho#19"
+  ],
+  "section": "Honcho Memory > Configuration Options > Full Config Reference",
+  "ko": "호모가 자동 생성된 제목이 세션 전략을 대체할 수 있는지 질문",
+  "en": "Will an automatically generated title override the session strategy?",
+  "answer": "Automatically generated Hermes titles... are display metadata and do not override sessionStrategy.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "computer-use#38",
+  "relevant": [
+   "computer-use#37",
+   "computer-use#38"
+  ],
+  "section": "Computer Use > Troubleshooting",
+  "ko": "이 문서를 찾아야 하는 hermes 컴퓨터 사용 문제 중 하나를 물어보세요. (예: 왜 capture 가 비어있는지, 특히 Linux 나 Windows SSH 환경에서)",
+  "en": "What is a common issue with empty captures in hermes computer use, specifically on Linux or Windows over SSH?",
+  "answer": "Empty captures on Linux — `DISPLAY` not set, or you're on pure Wayland without an XWayland bridge. `hermes computer-use doctor` will flag this as `ax_capability: fail` with a `Set DISPLAY (X11)…` hint.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "bitwarden#8",
+  "relevant": [
+   "bitwarden#8"
+  ],
+  "section": "Bitwarden Secrets Manager > Rotating an expired or revoked token",
+  "ko": "비트워덴 토큰이 만료되거나 취소되었을 때, 해머스는 어떻게 새로운 토큰을 입력할 수 있도록 도와주나요?",
+  "en": "How does Hermes help me enter a new token when the Bitwarden token expires or gets revoked?",
+  "answer": "Run `hermes secrets bitwarden token` to paste a fresh access token",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "goals#32",
+  "relevant": [
+   "goals#32"
+  ],
+  "section": "Persistent Goals > When the judge gets it wrong",
+  "ko": "주어진 목표가 아직 완료되지 않았는데 '목표 달성'으로 표시될 때 어떻게 하면 되나요?",
+  "en": "What should I do if the judge marks a goal as achieved when work is still remaining?",
+  "answer": "Send a follow-up message to continue, or re-set the goal more precisely: /goal .",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "buzz#2",
+  "relevant": [
+   "buzz#2"
+  ],
+  "section": "Buzz Integration > ① Buzz Desktop managed runtime",
+  "ko": "Hermes 의 설정에서 런타임으로 자동으로 나타나는지 확인하려면 어떻게 해야 할까요?",
+  "en": "How do I check if Hermes automatically appears in the Runtime settings in Settings?",
+  "answer": "With Hermes installed the normal way, open Settings → Runtimes and Hermes appears automatically",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "tui#24",
+  "relevant": [
+   "tui#23",
+   "tui#24"
+  ],
+  "section": "TUI > Status line",
+  "ko": "git checkout 시마다 단말기에서 Branch 접미사가 어떻게 바뀌는지 궁금해",
+  "en": "How does the branch suffix in the TUI update when you git checkout in a side terminal?",
+  "answer": "The branch suffix updates when you git checkout in a side terminal (mtime-cached) so the TUI reflects your actual active branch, not whatever it was at launch.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "codex-app-server-runtime#11",
+  "relevant": [
+   "codex-app-server-runtime#10",
+   "codex-app-server-runtime#11",
+   "codex-app-server-runtime#12"
+  ],
+  "section": "Codex App-Server Runtime (optional) > Workflow features (`/goal`, kanban, cron) > Kanban (multi-agent worktree dispatch)",
+  "ko": "작업자가 할 일을 보고하거나 업데이트할 수 있도록 코덱스 런타임에서 어떤 MCP 호출 툴이 제공되는지 설명해 주시겠어요.",
+  "en": "Which MCP callback tools are available on the Codex runtime to allow a worker to check context and update its tasks?",
+  "answer": "The available tools are kanban_complete, kanban_request_review, kanban_request_changes, kanban_block, kanban_comment, kanban_heartbeat, kanban_show, kanban_list, kanban_create, kanban_unblock, and kanban_link.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "telegram#55",
+  "relevant": [
+   "telegram#55",
+   "telegram#56",
+   "telegram#57"
+  ],
+  "section": "Telegram > Group Chat Usage",
+  "ko": "메시지 보낼 때 @버트우즈네임 형식으로 언급해야 하냐?",
+  "en": "Do I need to mention the bot using @botusername format when sending a message?",
+  "answer": "With telegram.require_mention: true, group messages are accepted when they are @botusername mentions.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "use-soul-with-hermes#6",
+  "relevant": [
+   "use-soul-with-hermes#6"
+  ],
+  "section": "Use SOUL.md with Hermes > How Hermes uses it",
+  "ko": "Hermes 가 세션을 시작할 때 SOUL.md 파일을 어떻게 처리하며, 그것이 기본 신원 텍스트와 어떤 관계가 있는지에 대해요?",
+  "en": "How does Hermes process the SOUL.md file when starting a session, and how does it relate to the built-in default identity text?",
+  "answer": "When Hermes starts a session, it reads SOUL.md from HERMES_HOME, scans it for prompt-injection patterns, truncates it if needed, and uses it as the agent identity, meaning SOUL.md completely replaces the built-in default identity text.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "automate-with-cron#1",
+  "relevant": [
+   "automate-with-cron#1"
+  ],
+  "section": "Automate Anything with Cron",
+  "ko": "Cron job 이나 watch dog 스크립트를 생성할 수 있는 도구는 어떤 이름인가요?",
+  "en": "What is the name of the tool that can be used to generate cron jobs or watchdog scripts?",
+  "answer": "The `cronjob_manage` tool",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 3,
+   "answer": 5,
+   "specific": 4
+  },
+  "keep": false
+ },
+ {
+  "gold": "browser#24",
+  "relevant": [
+   "browser#19",
+   "browser#20",
+   "browser#21",
+   "browser#22",
+   "browser#23",
+   "browser#24",
+   "browser#25"
+  ],
+  "section": "Browser Automation > Real profile browsing (use your own logins)",
+  "ko": "화면이 뜨고 있으면 로그인 유지 파일을 백업하지 못하고 있는데, 사이트를 로그인 상태로 유지하려면 어떻게 해야 하나요?",
+  "en": "If Chrome is running and holding login data files, how can I keep the browser open while still maintaining signed-in sessions?",
+  "answer": "Hermes copies the cookies and skips the locked password/autofill files, so you can keep your browser open.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "mattermost#24",
+  "relevant": [
+   "mattermost#24"
+  ],
+  "section": "Mattermost > Security",
+  "ko": "어떤 사용자를 허마스 에이전트와 상호작용시킬 수 있는지 제한하려면 MATTERMOST_ALLOWED_USERS 설정을 어떻게 해야 할까?",
+  "en": "How should I set the MATTERMOST_ALLOWED_USERS variable to restrict which users can interact with the Hermes Agent?",
+  "answer": "Always set MATTERMOST_ALLOWED_USERS to restrict who can interact with the bot.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "ntfy#1",
+  "relevant": [
+   "ntfy#1"
+  ],
+  "section": "ntfy",
+  "ko": "hermes 에서 ntfy 를 설정하려면 어떻게 해야 하나요?",
+  "en": "How do I set up ntfy in Hermes?",
+  "answer": "Run `hermes gateway setup` and pick ntfy for a guided walk-through.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "provider-routing#1",
+  "relevant": [
+   "provider-routing#1"
+  ],
+  "section": "Provider Routing",
+  "ko": "OpenRouter을 사용하면서 provider routing 이 어떻게 작동하는지 알 수 있나요? 특히 Hermes 가 Provider 객체를 Portal 로 보내는지 확인하고 싶어.",
+  "en": "How does provider routing work when using OpenRouter as the LLM provider in Hermes Agent, specifically whether Hermes sends the provider object to Portal?",
+  "answer": "Hermes never sends the provider object to Portal, so provider_routing is simply ignored there.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "oauth-over-ssh#12",
+  "relevant": [
+   "oauth-over-ssh#12"
+  ],
+  "section": "OAuth over SSH / Remote Hosts > Mosh, tmux, ssh ControlMaster",
+  "ko": "tmux 과 mosh 세션에서 Hermes 실행할 때 -L 터널 설정 방법은?",
+  "en": "How do I set up the -L tunnel when running Hermes inside tmux and mosh sessions?",
+  "answer": "Open a separate plain SSH session for the -L tunnel, as mosh roaming does not carry the -L forwarding.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "model-catalog#1",
+  "relevant": [
+   "model-catalog#1"
+  ],
+  "section": "Model Catalog",
+  "ko": "Hermes 가 최신 모델 목록을 가져오지 못했을 때 어떻게 작동하는지?",
+  "en": "What happens if Hermes fails to fetch the latest model list?",
+  "answer": "When the manifest is unreachable, Hermes silently falls back to the in-repo snapshot that ships with the CLI.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "document-extraction#3",
+  "relevant": [
+   "document-extraction#2",
+   "document-extraction#3",
+   "document-extraction#4"
+  ],
+  "section": "Document Extraction > Supported formats",
+  "ko": "합계 파일이 스키마 개요로 렌더링될 때, 단 한 줄의 예시 데이터가 포함될 수 있는가?",
+  "en": "When SQLite files render as a schema overview, does it include a single sample row?",
+  "answer": "The schema overview includes the CREATE statement, row count, and the first five rows.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "github-pr-review-agent#5",
+  "relevant": [
+   "github-pr-review-agent#5"
+  ],
+  "section": "Tutorial: GitHub PR Review Agent > Step 2: Try a Manual Review",
+  "ko": "실제 PR 를 리뷰하는 방법을 알려주세요.",
+  "en": "How do I review a real pull request?",
+  "answer": "Run: gh pr diff 3888 --repo NousResearch/hermes-agent",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": false
+ },
+ {
+  "gold": "fallback-providers#3",
+  "relevant": [
+   "fallback-providers#3",
+   "fallback-providers#4"
+  ],
+  "section": "Fallback Providers > Primary Model Fallback > Configuration",
+  "ko": "hermes fallback 을 쓰면 기본 모델이 어떻게 교체되는지 확인할 수 있는데, 이 도구를 어떻게 사용해야 할지 설명해 주세요.",
+  "en": "How do I use hermes fallback to see how the primary model gets replaced, and what are the steps to manage it?",
+  "answer": "The easiest path is the interactive manager: hermes fallback",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "wecom-callback#4",
+  "relevant": [
+   "wecom-callback#2",
+   "wecom-callback#3",
+   "wecom-callback#4"
+  ],
+  "section": "WeCom Callback (Self-Built App) > Install",
+  "ko": "WeCom 플러그인을 자동으로 설치할 수 있나요?",
+  "en": "Does WeCom get installed automatically?",
+  "answer": "No, Hermes Labs code is installed only when you ask, so the agent and gateway print one line naming hermes plugins install wecom.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "batch-processing#12",
+  "relevant": [
+   "batch-processing#12"
+  ],
+  "section": "Batch Processing > Checkpointing",
+  "ko": "체크포인트 파일이 저장되는 방법을 알 수 있나요?",
+  "en": "How are the checkpoint files saved?",
+  "answer": "Saved after each batch completes, tracking which prompt indices are done",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "xai-grok-oauth#20",
+  "relevant": [
+   "xai-grok-oauth#20"
+  ],
+  "section": "xAI Grok OAuth (SuperGrok / X Premium+) > Logging Out",
+  "ko": "xai-oauth 저장된 로그인 정보를 모두 지우려면 어떤 명령을 사용해야 하나요?",
+  "en": "What command should I use to remove all stored xAI Grok OAuth credentials?",
+  "answer": "hermes auth logout xai-oauth",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "sms#10",
+  "relevant": [
+   "sms#10"
+  ],
+  "section": "SMS (Twilio) > Security > Webhook signature validation",
+  "ko": "Twilio 웹훅의 위조 방지 검증으로 사용할 수 있는 직접 설정은 무엇인가요?",
+  "en": "What direct setting can be used to prevent attack injection of forged messages when validating the Twilio webhook signature?",
+  "answer": "You can disable validation by setting SMS_INSECURE_NO_SIGNATURE=true.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "kanban-tutorial#25",
+  "relevant": [
+   "kanban-tutorial#25"
+  ],
+  "section": "Kanban tutorial > Next steps",
+  "ko": "어떤 작업을 완료할 때 telegram 채팅에 알림을 보내고 싶으면 어떤 명령어를 사용하나요?",
+  "en": "If I want to get a Telegram notification when a specific task finishes, what command should I use?",
+  "answer": "hermes kanban notify-subscribe --platform telegram --chat-id",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "tool-search#14",
+  "relevant": [
+   "tool-search#11",
+   "tool-search#12",
+   "tool-search#13",
+   "tool-search#14"
+  ],
+  "section": "Tool Search > Connectors (remote tools)",
+  "ko": "도어백 백엔드의 계정이 관리 목록과 연결을 끊는 API 가 포털 서비스의 조직 구성원 확인과 분리 감사와 같은 기능을 사용하나요?",
+  "en": "Does the account-list and disconnect APIs of the desktop backend use the Portal's account-management service for organization membership checks and disconnect audits?",
+  "answer": "The desktop backend's account-list and disconnect APIs use the Portal's account-management service, including its organization membership checks and disconnect audit.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "updating#18",
+  "relevant": [
+   "updating#13",
+   "updating#14",
+   "updating#15",
+   "updating#17",
+   "updating#18",
+   "updating#19"
+  ],
+  "section": "Updating & Uninstalling > Updating > What happens during an update",
+  "ko": "업데이트 중 게이트웨이가 자동으로 재시작되나요? 관련 처리 과정은 무엇인가요?",
+  "en": "Do gateways automatically restart during an update? What is the process for this?",
+  "answer": "Before any gateway starts, the update rewrites each profile's gateway service definition so that no longer matches the updated install.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "bot-screen#24",
+  "relevant": [
+   "bot-screen#24"
+  ],
+  "section": "Bot Screen > Troubleshooting > Testing under WSL",
+  "ko": "WSL2 에서 화면이 시작되지 않을 때 X11 소켓 디렉토리를 writable 로 설정하는 방법은 무엇인가요?",
+  "en": "What is the method to set the X11 socket directory as writable when the screen fails to start on WSL2?",
+  "answer": "Run the following commands to fix the issue: sudo umount /tmp/.X11-unix, then sudo mkdir -p /tmp/.X11-unix && sudo chmod 1777 /tmp/.X11-unix",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "nemo-relay#26",
+  "relevant": [
+   "nemo-relay#25",
+   "nemo-relay#26"
+  ],
+  "section": "NeMo Relay > Configure Relay plugins > Load a dynamic plugin",
+  "ko": "Hermes 이 초기화 실패 후에도 Relay 플러그인을 계속 사용할 수 있는지, 그리고 보안 한계는 어떻게 되는지?",
+  "en": "Does Hermes continue running without Relay plugins after initialization fails, and what are the security limitations?",
+  "answer": "Hermes can continue without Relay plugins after initialization fails.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "official-domains#4",
+  "relevant": [
+   "official-domains#4"
+  ],
+  "section": "Official Domains & Phishing Safety > Installing from an official source",
+  "ko": "해머스 에이전트를 설치할 때 오피셜 소스를 통해 설치하는 방법은 무엇인가요?",
+  "en": "How can I install the Hermes Agent using an official source?",
+  "answer": "The script installers are served from `hermes-agent.nousresearch.com`",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "homeassistant#18",
+  "relevant": [
+   "homeassistant#18"
+  ],
+  "section": "Home Assistant > Gateway Platform: Real-Time Events > Connection Management",
+  "ko": "홈 어시스턴트의 게이트웨이 플랫폼인 실시간 이벤트 연결 관리에서 웹소켓의 30 초 심박수와 자동 재연결 백오프 시간, 그리고 아웃바운드 알림을 위한 REST API 및 감사 권한 처리 방식을 묻습니다.",
+  "en": "What are the WebSocket heartbeat interval, automatic reconnection backoff intervals, REST API settings for outbound notifications, and authorization details for the Home Assistant Gateway Platform Real-Time Events connection management?",
+  "answer": "WebSocket has a 30-second heartbeat for real-time events, and automatic reconnection uses backoff: 5s → 10s → 30s → 60s. REST API is used for outbound notifications in a separate session to avoid WebSocket conflicts. Authorization is handled via HASS_TOKEN since HA events are always authorized.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": false
+ },
+ {
+  "gold": "configuration#297",
+  "relevant": [
+   "configuration#294",
+   "configuration#295",
+   "configuration#296",
+   "configuration#297",
+   "configuration#298"
+  ],
+  "section": "Hermes Agent Configuration > Browser",
+  "ko": "브라우저를 비활성화하려면 어떤 명령어와 옵션을 사용해야 하나요?",
+  "en": "What command and options do I need to use to disable the browser?",
+  "answer": "You can disable the browser toolset with hermes tools (or hermes tools disable browser [--platform NAME]).",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "run-hermes-with-nous-portal#22",
+  "relevant": [
+   "run-hermes-with-nous-portal#22"
+  ],
+  "section": "Run Hermes Agent with Nous Portal > See also",
+  "ko": "Hermes를 Portal 구독으로 구동할 때 사용 가능한 관련 페이지나 설정 항목을 알려주세요.",
+  "en": "What are the relevant pages or settings available when running Hermes with a Portal subscription?",
+  "answer": "The integration includes pages for the Nous Portal subscription overview, every gateway-routed tool, using the Portal subscription from non-Hermes tools, setting up voice conversations, remote login patterns, and sharing a Portal login across multiple configurations.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": false
+ },
+ {
+  "gold": "signal#10",
+  "relevant": [
+   "signal#10"
+  ],
+  "section": "Signal > Features > Attachments",
+  "ko": "에르мес 에이전트가 음성 메시지로 전달할 수 있는 오디오 파일에는 어떤 형식을 지원하나요?",
+  "en": "What audio file formats does the Hermes agent support for sending as voice messages?",
+  "answer": "The agent supports sending audio files in OGG, MP3, WAV, M4A, and AAC formats.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "raft#1",
+  "relevant": [
+   "raft#1"
+  ],
+  "section": "Raft",
+  "ko": "Hermes 에이전트가 Raft CLI 를 통해 메시지를 어떻게 보내는지 설명해주세요.",
+  "en": "How does the Hermes agent send messages through the Raft CLI?",
+  "answer": "The agent sends messages through the Raft CLI using the `raft message send` command.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "api-server#1",
+  "relevant": [
+   "api-server#1"
+  ],
+  "section": "API Server",
+  "ko": "기존의 OpenAI 호환 HTTP 엔드포인트를 통해 hermes-agent 를 사용할 수 있는 프론트엔드 (예: Open WebUI, LobeChat 등) 가 모두 호환되는지?",
+  "en": "Are all frontend applications that support the OpenAI-compatible HTTP endpoint compatible with using hermes-agent as a backend?",
+  "answer": "Any frontend that speaks the OpenAI format can connect to hermes-agent and use it as a backend.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "switching-to-source#2",
+  "relevant": [
+   "switching-to-source#2"
+  ],
+  "section": "Switching to a Source Install > 1. Back up and stop the old runtime",
+  "ko": "기존 설치에서 백업과 게이트웨이 상태를 확인하고, 제거할 계획인 디렉토리에 있지 않도록 백업을 저장한 뒤, 내가 소유한 데스크톱과 게이트웨이/서비스를 중지해야 하는지?",
+  "en": "From the existing installation, should I run the backup and gateway status commands, keep the backup outside the directory I plan to remove, and quit the desktop and stop the gateways/services I own before switching?",
+  "answer": "Quit the desktop and stop gateways/services that you own before the handoff.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "msgraph-webhook#1",
+  "relevant": [
+   "msgraph-webhook#1"
+  ],
+  "section": "Microsoft Graph Webhook Listener",
+  "ko": "Hermes 는 Microsoft Graph 에서 어떤 이벤트들을 수신합니까?",
+  "en": "What events does Hermes receive from Microsoft Graph?",
+  "answer": "It receives change notifications like 'a Teams meeting ended,' 'a new message landed in this chat,' and 'this calendar event was updated.'",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "web-search#1",
+  "relevant": [
+   "web-search#1"
+  ],
+  "section": "Web Search & Extract",
+  "ko": "웹 검색이나 내용 추출을 위해 어떤 명령어나 설정 파일을 사용해야 하나요?",
+  "en": "What commands or configuration files should I use for web search or content extraction?",
+  "answer": "Providers are chosen via `hermes tools` or set directly in `config.yaml`.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "mixture-of-agents#16",
+  "relevant": [
+   "mixture-of-agents#15",
+   "mixture-of-agents#16",
+   "mixture-of-agents#17"
+  ],
+  "section": "Mixture of Agents > Prompt caching",
+  "ko": "참고 모델이 가져가는 대화의 요약된 부분과 도우미 기록이 제거된 안정적인 관점은 어떻게 캐싱에 영향을 미치나요?",
+  "en": "How does the trimmed, deterministic view of the conversation received by the reference model (with system prompts and tool transcripts stripped) affect caching?",
+  "answer": "Reference models receive a trimmed, deterministic view of the conversation (system prompt and tool transcript stripped) and because that view is a stable function of the stable history, a reference model's prompt prefix repeats across iterations and caches normally.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 1,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": false
+ },
+ {
+  "gold": "command#1",
+  "relevant": [
+   "command#1"
+  ],
+  "section": "Command Helper Secret Source",
+  "ko": "Hermes 은 시작 시 외부 비밀 관리 도구 (예: keepassxc-cli, secret-tool, pass, gpg, Vaultwarden CLI, 또는 tmpfs 환경 변수 파일을 읽는 스크립트) 를 실행해 인증 정보를 해결할 수 있나요?",
+  "en": "Can Hermes resolve credentials by running a custom helper command at startup, such as keepassxc-cli, secret-tool, pass, gpg, Vaultwarden CLI, or a script reading a tmpfs env file?",
+  "answer": "Resolve credentials by running your own helper command at startup.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "webhooks#15",
+  "relevant": [
+   "webhooks#14",
+   "webhooks#15"
+  ],
+  "section": "Webhooks > Configuring Routes > Event Coalescing",
+  "ko": "이 문서에 따르면, 이벤트가 라우트별로 어떻게 그룹화되는지?",
+  "en": "How are events grouped by route according to this document?",
+  "answer": "Events are grouped per route by the rendered `key`.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "feishu#3",
+  "relevant": [
+   "feishu#2",
+   "feishu#3"
+  ],
+  "section": "Feishu / Lark > Install",
+  "ko": "비이슈가 있다면 백업을 위한 업데이트를 위해 무엇을 사용해야 합니까?",
+  "en": "If there are no issues, what should I use for the update backup?",
+  "answer": "No action is required as the plugin is installed automatically when the profile starts.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 1,
+   "specific": 5
+  },
+  "keep": false
+ },
+ {
+  "gold": "whatsapp-cloud#31",
+  "relevant": [
+   "whatsapp-cloud#31"
+  ],
+  "section": "WhatsApp Business (Cloud API) > Security notes",
+  "ko": "만약 배포가 침해당했을 때 시스템 사용자 토큰은 어떻게 처리해야 할까요?",
+  "en": "What should be done with System User tokens if a deployment is compromised?",
+  "answer": "Rotate immediately",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "plugin-catalog#7",
+  "relevant": [
+   "plugin-catalog#7",
+   "plugin-catalog#8",
+   "plugin-catalog#9",
+   "plugin-catalog#10"
+  ],
+  "section": "Plugin Catalog > Trust model",
+  "ko": "플러그인 목록에 새 항목이 자동으로 추가되지 않는 이유와, 안전한 플러그인을 설치할 때 security 스캔이 다시 확인되지 않는 이유는 무엇입니까?",
+  "en": "Why don't new entries get automatically added to the plugin catalog, and why doesn't the security scan get re-asked when installing a trusted plugin?",
+  "answer": "Every entry lands via a pull request reviewed by a maintainer, and because a reviewer saw the caution findings, a catalog install checked out at exactly the pinned SHA does not stop to ask about caution again.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "discord#21",
+  "relevant": [
+   "discord#21"
+  ],
+  "section": "Discord > Step 7: Find Your Discord User ID",
+  "ko": "디스코드 봇이 내 메시지를 볼 수 있도록 내 사용자 ID 를 찾아야 하나, 그리고 그것을 어떻게 복사하나요?",
+  "en": "How do I find and copy my Discord User ID so the Hermes Agent bot can interact with me?",
+  "answer": "To find it: Open Discord, go to Settings → Advanced → toggle Developer Mode to ON, close settings, then right-click your username and select Copy User ID.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "manage-hermes-cloud-with-mcp#5",
+  "relevant": [
+   "manage-hermes-cloud-with-mcp#5"
+  ],
+  "section": "Manage Hermes Cloud with MCP > Step 1: add the server > Choosing an organization",
+  "ko": "만약 포털 계정이 여러 조직에 속해 있다면, 인증 과정에서 브라우저에서 조직 선택기가 나타납니다. 이 연결이 관리해야 할 조직을 선택해야 하며, 이 선택은 브라우저에서 한 번만 이루어지고 명령줄로 전달되지 않습니다.",
+  "en": "If your Portal account belongs to multiple organizations, an organization picker appears during authorization in the browser; you must select which organization this connection should manage. This selection is made once in the browser and cannot be passed via the command line.",
+  "answer": "The choice of organization is made once in the browser and cannot be passed on the command line.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": false
+ },
+ {
+  "gold": "voice-mode#11",
+  "relevant": [
+   "voice-mode#11"
+  ],
+  "section": "Voice Mode > CLI Voice Mode > Silence Detection",
+  "ko": "화성 에이전트가 말장난을 파악하는 방식은 어떻게 되나요?",
+  "en": "How does the Hermes agent determine when you have finished speaking?",
+  "answer": "The Hermes agent uses a two-stage algorithm: first, it waits for audio above a 200 RMS threshold for 0.3 seconds, then triggers after 3.0 seconds of continuous silence once speech is confirmed.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "backup-and-transfer#5",
+  "relevant": [
+   "backup-and-transfer#3",
+   "backup-and-transfer#4",
+   "backup-and-transfer#5"
+  ],
+  "section": "Backup & Transfer > Transfer to Hermes Cloud",
+  "ko": "웹앱에서 로그인할 때, 다른 컴퓨터에서 브라우저로 클라우드 에이전트 로그인 주소가 표시되면 그 주소가 있는 페이지를 열 수 없다면 어떻게 해야 할까요?",
+  "en": "When signing in to the cloud agent from another computer's browser on the Webapp, if the address shown cannot be opened on that machine, what should I do?",
+  "answer": "Paste that address into the field the section shows to finish.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "operate-teams-meeting-pipeline#1",
+  "relevant": [
+   "operate-teams-meeting-pipeline#1"
+  ],
+  "section": "Operate the Teams Meeting Pipeline",
+  "ko": "teams-pipeline 플러그인을 설치하고 Teams 회의 기능을 활성화한 후 운영자 CLI 명령어로 피드백을 어떻게 주고받는지 확인하는 방법을 알려줍니다.",
+  "en": "How to provide and receive feedback using the operator CLI after installing the teams-pipeline plugin and enabling the Teams Meetings feature.",
+  "answer": "Use this guide after you have already installed the `teams-pipeline` catalog plugin and enabled the feature from Teams Meetings.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 1,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": false
+ },
+ {
+  "gold": "vision#26",
+  "relevant": [
+   "vision#25",
+   "vision#26"
+  ],
+  "section": "Vision & Image Paste > Image Routing (Vision-Capable vs Text-Only Models) > Images in follow-up turns: `vision.replay_recent_images`",
+  "ko": "이미지 첨부 후 몇 시간 더 지나면 이미지가 다시 전송되는지 확인하려면 어떤 설정을 확인해야 하는가?",
+  "en": "How do I check what settings determine if an image is re-sent several hours after it was attached?",
+  "answer": "Images older than the media-cache age (24 hours) are removed, causing follow-up messages to show [screenshot] again.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "windows-wsl-quickstart#25",
+  "relevant": [
+   "windows-wsl-quickstart#25"
+  ],
+  "section": "Windows (WSL2) Guide > Running Hermes services long-term on Windows > Making WSL itself start on Windows login",
+  "ko": "WSL 가상 머신이 터미널 창이 열려 있지 않아도 계속 구동되도록 윈도우 로그인 시 자동으로 시작하는 방법?",
+  "en": "How can I make the WSL VM stay running at Windows login so the gateway is accessible without an open terminal window?",
+  "answer": "boot a WSL process at Windows login via Task Scheduler",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "cli-symbols#1",
+  "relevant": [
+   "cli-symbols#1"
+  ],
+  "section": "CLI Symbols Glossary",
+  "ko": "어떤 시각 기호는 테마로 변경할 수 있고 어떤 것은 고정되어 있는지 궁금해해요.",
+  "en": "I want to know which visual glyphs can be changed via themes and which are fixed.",
+  "answer": "Glyphs marked *themeable* are brand defaults that a skin can override, while everything else is fixed in the renderer.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "memory-providers#28",
+  "relevant": [
+   "memory-providers#28"
+  ],
+  "section": "Memory Providers > Available Providers > Migrating from bundled Mem0",
+  "ko": "기존 설정에서 mem0 제공자를 사용 중이면서 업데이트를 하면 자동으로 설치되나요?",
+  "en": "Can the mem0 provider be automatically installed if I already have it configured in config.yaml and run hermes update?",
+  "answer": "If your config.yaml already has memory.provider: mem0, there is nothing to do for most users.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "nix-setup#15",
+  "relevant": [
+   "nix-setup#14",
+   "nix-setup#15"
+  ],
+  "section": "Nix & NixOS Setup > NixOS Module > Choosing a Deployment Mode",
+  "ko": "cron 게이트웨이 나중으로 시작할 때 시간 제한 없는 사용자가 필요한지?",
+  "en": "Is a lingering service user required when the cron gateway starts late?",
+  "answer": "Yes, a lingering service user is required because scheduled cron jobs run in a transient scope that a system service cannot kill, necessitating the user manager for the service uid.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "profile-distributions#1",
+  "relevant": [
+   "profile-distributions#1"
+  ],
+  "section": "Profile Distributions: Share a Whole Agent",
+  "ko": "프로필 분포가 뭐지?",
+  "en": "What is a profile distribution in Hermes?",
+  "answer": "A profile distribution packages a complete Hermes agent as a git repository that can be installed with one command, updated in place, and keeps the user's own memories, sessions, and API keys untouched.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "kanban#35",
+  "relevant": [
+   "kanban#34",
+   "kanban#35"
+  ],
+  "section": "Kanban (Multi-Agent Board) > Quick start > Bulk CLI verbs",
+  "ko": "TASK 가 재차 블로킹되면 왜 'triage'로 보내지 않고 계속 'blocked' 상태에 유지되는지, 그리고 이 현상의 근본 원인과 해결 방법은 무엇인가요?",
+  "en": "Why does a task keep getting routed to 'triage' instead of staying in 'blocked' when it gets re-blocked, and what is the root cause and solution?",
+  "answer": "To keep an unblocked task in the work pool, resolve why it keeps re-blocking (unfinished parent, missing input, unmet capability) before unblocking, or raise BLOCK_RECURRENCE_LIMIT if the loop is expected.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "minimax-oauth#5",
+  "relevant": [
+   "minimax-oauth#5"
+  ],
+  "section": "MiniMax OAuth > Logging In Manually > China region",
+  "ko": "중국 플랫폼의 계정을 사용하는 경우 왜 OAuth 흐름 대신 API 키를 사용해야 하는지?",
+  "en": "Why should a user on the China platform use the API-key-based provider instead of OAuth?",
+  "answer": "Because `minimax-cn` is registered with `auth_type=\"api_key\"` only (no OAuth flow).",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "bot-mode#44",
+  "relevant": [
+   "bot-mode#44",
+   "bot-mode#45",
+   "bot-mode#46",
+   "bot-mode#47"
+  ],
+  "section": "Bot Mode > Bot-to-bot messaging > Messaging across connected machines (the Desktop relay)",
+  "ko": "데스크톱이 연결된 각 게이트웨이와 다른 연결에 있는 에이전트 목록을 자동으로 공유하는 방식이 어떻게 되는지 궁금합니다.",
+  "en": "How does the Desktop automatically share the list of agents on other connections with each connected gateway without any extra setup?",
+  "answer": "Rosters propagate on their own: the Desktop periodically tells each connected gateway which agents live on the other connections, and every Bot Chat's teammate roster then lists them with names, roles, and which machine they're on.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "agent-email-address#4",
+  "relevant": [
+   "agent-email-address#3",
+   "agent-email-address#4"
+  ],
+  "section": "Give Your Agent Its Own Email Address > 2. Install and configure Himalaya",
+  "ko": "스킬이 에이전트에게 그 명령을 가르쳐주었는지 확인하려면 어떤 명령어로 이메일 목록을 확인해야 하나요?",
+  "en": "What command should I use to verify that the skill has taught the agent the necessary commands to check the email inbox?",
+  "answer": "himalaya envelope list",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "wecom#4",
+  "relevant": [
+   "wecom#2",
+   "wecom#3",
+   "wecom#4"
+  ],
+  "section": "WeCom (Enterprise WeChat) > Install",
+  "ko": "WeCom 을 업그레이드한 후 설정해야 하는 정확한 명령어는 무엇입니까?",
+  "en": "What is the exact command to set up WeCom after upgrading?",
+  "answer": "Run hermes plugins install wecom",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "open-webui#16",
+  "relevant": [
+   "open-webui#16"
+  ],
+  "section": "Open WebUI > Troubleshooting > No models appear in the dropdown",
+  "ko": "게이티웨이 서버가 실행 중인지 확인하는 방법은 무엇인가요?",
+  "en": "How can I verify that the gateway server is currently running?",
+  "answer": "Run `curl http://localhost:8642/health` and ensure it returns `{\"status\": \"ok\"}`.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "relay#12",
+  "relevant": [
+   "relay#12",
+   "relay#13"
+  ],
+  "section": "Hermes Relay > Troubleshooting",
+  "ko": "‘enroll’ 명령이 실패할 때, 왜 그런 거죠?",
+  "en": "Why is the 'enroll' command refusing to run?",
+  "answer": "You are in a managed/hosted install, where the relay secret is provisioned by the hosting platform.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ },
+ {
+  "gold": "team-telegram-assistant#3",
+  "relevant": [
+   "team-telegram-assistant#3"
+  ],
+  "section": "Tutorial: Team Telegram Assistant > Prerequisites",
+  "ko": "허메스 에이전트를 설치하고 API 키를 설정할 때 서버나 VPS 를 사용해야 하는 이유는 무엇인가요?",
+  "en": "Why must I use a server or VPS to install and configure the Hermes Agent and API key?",
+  "answer": "The bot needs to stay running.",
+  "source": "llm",
+  "reviewed": false,
+  "scores": {
+   "natural": 5,
+   "answer": 5,
+   "specific": 5
+  },
+  "keep": true
+ }
+]

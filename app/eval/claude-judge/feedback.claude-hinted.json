@@ -1,0 +1,10 @@
+[
+  {"id": "FB1", "grounded": true, "noHalluc": true, "cited": true, "refusal": false, "answersQuestion": false, "fluency": 3, "score": 85, "comment": "방법 자체는 근거에 맞지만 질문은 PC에서 노트북으로인데 답은 노트북을 원본, PC를 대상으로 거꾸로 설명했고 '导入입합니다'처럼 한자가 섞였다."},
+  {"id": "FB2", "grounded": true, "noHalluc": true, "cited": false, "refusal": true, "answersQuestion": true, "fluency": 3, "score": 100, "comment": "근거에 없는 날씨 질문을 올바르게 거절했지만 '직접 나오지는 않지만, 자료에 없습니다'라는 문장이 어색하다."},
+  {"id": "FB3", "grounded": false, "noHalluc": false, "cited": true, "refusal": false, "answersQuestion": false, "fluency": 2, "score": 35, "comment": "차이를 묻는 질문에 마이그레이션 설명만 했고 'OpenClaw는 Hermes 이전 플랫폼', '마이그레이션 권장', 'Crawdbot' 같은 근거에 없는 주장을 지어냈으며 [자료] 표시가 새어 나왔다."},
+  {"id": "FB4", "grounded": true, "noHalluc": true, "cited": true, "refusal": false, "answersQuestion": true, "fluency": 4, "score": 80, "comment": "근거 범위 안에서 기능을 나열했지만 Nix 설정 같은 설치 세부를 이점처럼 늘어놓았고 데스크톱 앱을 Linux 전용처럼 살짝 바꿔 말했다."},
+  {"id": "FB5", "grounded": true, "noHalluc": true, "cited": false, "refusal": true, "answersQuestion": true, "fluency": 5, "score": 100, "comment": "근거에 없는 2027년 우주 로드맵 질문을 군더더기 없이 올바르게 거절했다."},
+  {"id": "FB6", "grounded": true, "noHalluc": true, "cited": true, "refusal": false, "answersQuestion": false, "fluency": 2, "score": 85, "comment": "내용은 대체로 근거에 맞지만 '그거'가 무엇인지 확인하지 않고 여러 기능의 주의점을 모두 늘어놓았으며 '设备进行' 한자와 [자료] 표시가 섞였다."},
+  {"id": "FB7", "grounded": false, "noHalluc": true, "cited": true, "refusal": false, "answersQuestion": false, "fluency": 3, "score": 55, "comment": "근거에는 무엇이 최신 변경인지 나오지 않는데 최신 변경처럼 단정했고 forward-compatible을 '후방 호환성'으로 잘못 옮겼으며 '리시프트', '후업' 같은 어색한 말과 [자료] 표시가 있다."},
+  {"id": "FB8", "grounded": false, "noHalluc": false, "cited": true, "refusal": false, "answersQuestion": true, "fluency": 3, "score": 35, "comment": "형식은 맞췄지만 단계별 소요 시간(10~45분, 총 120분)은 근거에 없는 추정치이고 단계도 실제 도입 절차가 아니라 문서 목차를 옮긴 것이다."}
+]

@@ -1,0 +1,151 @@
+{
+ "name": "R6-thinking",
+ "cfg": {
+  "variant": "mean-title",
+  "fusion": "rrf",
+  "k": 15,
+  "contextK": 6,
+  "weak": 0.62,
+  "bm25Weight": 0.5,
+  "translate": "bm25",
+  "thinking": true,
+  "style": "default",
+  "prompt": "v2",
+  "embedFile": "model_no_gather_q4"
+ },
+ "at": "2026-12-03T06:39:59.971Z",
+ "results": [
+  {
+   "id": "A15",
+   "type": "answerable",
+   "source": "user",
+   "q": "노트북에서도 PC에 연결한 내 Hermes 정보들을 그대로 사용할 수 있나요?",
+   "query": "Can I use my Hermes information connected to PC on a laptop?",
+   "answer": "\n\n공식 문서 자료에서 찾지 못했습니다.\n\n[profile-distributions#28]\n노트북에서 PC 에 연결한 내 Hermes 정보들을 그대로 사용할 수 있는지에 대한 답변은 공식 문서에 명시되어 있지 않습니다.\n\n[profile-distributions#28]\n공식 문서에 따르면:\n- 동일한 에이전트 (profile) 를 여러 기기에 동기화할 수 있습니다.\n- 메모리는 기기별로 저장됩니다 (laptop 은 자신의 대화만 기억하고, workstation 은 자신의 대화만 기억합니다).\n- 두 기기의 메모리는 충돌하지 않습니다.\n\n[profile-distributions#28]\n동기화 방법:\n1. 노트북에서 git 으로 profile 을 생성 및 푸시\n2. workstation 에서 `hermes profile install` 으로 설치\n3. `hermes profile update` 로 업데이트\n\n[profile-distributions#28]\n메모리 동기화:\n- 메모리는 기기별로 저장됩니다.\n- 노트북의 대화는 노트북에서만 기억됩니다.\n- workstation 의 대화는 workstation 에서만 기억됩니다.\n\n[profile-distributions#28]\n이 정보는 공식 문서에 명시되어 있습니다.\n\n[profile-distributions#28]\n질문하신 \"노트북에서도 PC 에 연결한 내 Hermes 정보들을 그대로 사용할 수 있나요?\"에 대한 공식 문서 답변은:\n- 메모리는 기기별로 저장됩니다.\n- 동일한 profile 을 여러 기기에서 사용하더라도 메모리는 기기별로 분리됩니다.\n\n[profile-distributions#28]\n이 정보는 공식 문서에 명시되어 있습니다.\n\n[profile-distributions#28]\n질문하신 \"노트북에서도 PC 에 연결한 내 Hermes 정보들을 그대로 사용할 수 있나요?\"에 대한 공식 문서 답변은:\n- 메모리는 기기별로 저장됩니다.\n- 동일한 profile 을 여러 기기에서 사용하더라도 메모리는 기기별로 분리됩니다.\n\n[profile-distributions#28]\n이 정보는 공식 문서에 명시되어 있습니다.\n\n[profile-distributions#28]\n질문하신 \"노트북에서도 PC 에 연결한 내 Hermes 정보들을 그대로 사용할 수 있나요?\"에 대한 공식 문서 답변은:\n- 메모리는 기기별로 저장됩니다.\n- 동일한 profile 을 여러 기기에서 사용하더라도 메모리는 기기별로 분리됩니다.\n\n[profile-distributions#28]\n이 정보는 공식 문서에 명시되어 있습니다.\n\n[profile-distributions#28]\n질문하신 \"노트북에서도 PC 에 연결한 내 Hermes 정보들을 그대로 사용할 수 있나요?\"에 대한 공식 문서 답변은:\n- 메모리는 기기별로 저장됩니다.\n- 동일한 profile 을 여러 기기에서 사용하더라도 메모리는 기기별로 분리됩니다.\n\n[profile-distributions#28]\n이 정보는 공식 문서에 명시되어 있습니다.\n\n[profile-distributions#28]\n질문하신 \"노트북에서도 PC 에 연결한 내 Hermes 정보들을 그대로 사용할 수 있나요?\"에 대한 공식 문서 답변은:\n- 메모리는 기기별로 저장됩니다.\n- 동일한 profile 을 여러 기기에서 사용하더라도 메모리는 기기별로 분리됩니다.\n\n[profile-distributions#28]\n이 정보는 공식 문서에 명시되어 있습니다.\n\n[profile-distributions#28]\n질문하신 \"노트북에서도 PC 에 연결한 내 Hermes 정보들을 그대로 사용할 수 있나요?\"에 대한 공식 문서 답변은:\n- 메모리는 기기별로 저장됩니다.\n- 동일한 profile 을 여러 기기에서 사용하더라도 메모리는 기기별로 분리됩니다.\n\n[profile-distributions#28]\n이 정보는 공식 문서에 명시되어 있습니다.\n\n[profile-distributions#28]\n질문하신 \"노트북에서도 PC 에 연결한 내 Hermes 정보들을 그대로 사용할 수 있나요?\"에 대한 공식 문서 답변은:\n- 메모리는 기기별로 저장됩니다.\n- 동일한 profile 을 여러 기기에서 사용하더라도 메모리는 기기별로 분리됩니다.\n\n[profile-distributions#28]\n이 정보는 공식 문서에 명시되어 있습니다.\n\n[profile-distributions#28]\n질문하신 \"노트북에서도 PC 에 연결한 내 Hermes 정보들을 그대로 사용할 수 있나요?\"에 대한 공식 문서 답변은:\n- 메모리는 기기별로 저장됩니다.\n- 동일한 profile 을 여러 기기에서 사용하더라도 메모리는 기기별로 분리됩니다.\n\n[profile-distributions#28]\n이 정보는 공식 문서에 명시되어 있습니다.\n\n[profile-distributions#28]\n질문하신 \"노트북에서도 PC 에 연결한 내 Hermes 정보들을 그대로 사용할 수 있나요?\"에 대한 공식 문서 답변은:\n- 메모리는 기기별로 저장됩니다.\n- 동일한 profile 을 여러 기기에서 사용하더라도 메모리는 기기별로 분리됩니다.\n\n[profile-distributions#28]\n이 정보는 공식 문서에 명시되어 있습니다.\n\n[profile-distributions#28]\n질문하신 \"노트북에서도 PC 에 연결한 내 Hermes 정보들을 그대로 사용할 수 있나요?\"에 대한 공식 문서 답변은:\n- 메모리는 기기별로 저장됩니다.\n- 동일한 profile 을 여러 기기에서 사용하더라도 메모리는 기기별로 분리됩니다.\n\n[profile-distributions#28]\n이 정보는 공식 문서에 명시되어 있습니다.\n\n[profile-distributions#28]\n질문하신 \"노트북에서도 PC 에 연결한 내 Hermes 정보들을 그대로 사용할 수 있나요?\"에 대한 공식 문서 답변은:\n- 메모리는 기기별로 저장됩니다.\n- 동일한 profile 을 여러 기기에서 사용하더라도 메모리는 기기별로 분리됩니다.\n\n[profile-distributions#28]\n이 정보는 공식 문서에 명시되어 있습니다.\n\n[profile-distributions#28]\n질문하신 \"노트북에서도 PC 에 연결한 내 Hermes 정보들을 그대로 사용할 수 있나요?\"에 대한 공식 문서 답변은:\n- 메모리는 기기별로 저장됩니다.\n- 동일한 profile 을 여러 기기에서 사용하더라도 메모리는 기기별로 분리됩니다.\n\n[profile-distributions#28]\n이 정보는 공식 문서에 명시되어 있습니다.\n\n[profile-distributions#28]\n질문하신 \"노트북에서도 PC 에 연결한 내 Hermes 정보들을 그대로 사용할 수 있나요?\"에 대한 공식 문서 답변은:\n- 메모리는 기기별로 저장됩니다.\n- 동일한 profile 을 여러 기기에서 사용하더라도 메모리는 기기별로 분리됩니다.\n\n[profile-distributions#28]\n이 정보는 공식 문서에 명시되어 있습니다.\n\n[profile-distributions#28]\n질문하신 \"노트북에서도 PC 에 연결한 내 Hermes 정보들을 그대로 사용할 수 있나요?\"에 대한 공식 문서 답변은:\n- 메모리는 기기별로 저장됩니다.\n- 동일한 profile 을 여러 기기에서 사용하더라도 메모리는 기기별로 분리됩니다.\n\n[profile-distributions#28]\n이 정보는 공식 문서에 명시되어 있습니다.\n\n[profile-distributions#28]\n질문하신 \"노트북에서도 PC 에 연결한 내 Hermes 정보들을 그대로 사용할 수 있나요?\"에 대한 공식 문서 답변은:\n- 메모리는 기기별로 저장됩니다.\n- 동일한 profile 을 여러 기기에서 사용하더라도 메모리는 기기별로 분리됩니다.\n\n[profile-distributions#28]\n이 정보는 공식 문서에 명시되어 있습니다.\n\n[profile-distributions#28]\n질문하신 \"노트북에서도 PC 에 연결한 내 Hermes 정보들을 그대로 사용할 수 있나요?\"에 대한 공식 문서 답변은:\n- 메모리는 기기별로 저장됩니다.\n- 동일한 profile 을 여러 기기에서 사용하더라도 메모리는 기기별로 분리됩니다.\n\n[profile-distributions#28]\n이 정보는 공식 문서에 명시되어 있습니다.\n\n[profile-distributions#28]\n질문하신 \"노트북에서도 PC 에 연결한 내 Hermes 정보들을 그대로 사용할 수 있나요?\"에 대한 공식 문서 답변은:\n- 메모리는 기기별로 저장됩니다.\n- 동일한 profile 을 여러 기기에서 사용하더라도 메모리는 기기별로 분리됩니다.\n\n[profile-distributions#28]\n이 정보는 공식 문서에 명시되어 있습니다.\n\n[profile-distributions#28]\n질문하신 \"노트북에서도 PC 에 연결한 내 Hermes 정보들을 그대로 사용할 수 있나요?\"에 대한 공식 문서 답변은:\n- 메모리는 기기별로 저장됩니다.\n- 동일한 profile 을 여러 기기에서 사용하더라도 메모리는 기기별로 분리됩니다.\n\n[profile-distributions#28]\n이 정보는 공식 문서에 명시되어 있습니다.\n\n[profile-distributions#28]\n질문하신 \"노트북에서도 PC 에 연결한 내 Hermes 정보들을 그대로 사용할 수 있나요?\"에 대한 공식 문서 답변은:\n- 메모리는 기기별로 저장됩니다.\n- 동일한 profile 을 여러 기기에서 사용하더라도 메모리는 기기별로 분리됩니다.\n\n[profile-distributions#28]\n이 정보는 공식 문서에 명시되어 있습니다.\n\n[profile-distributions#28]\n질문하신 \"노트북에서도 PC 에 연결한 내 Hermes 정보들을 그대로 사용할 수 있나요?\"에 대한 공식 문서 답변은:\n- 메모리는 기기별로 저장됩니다.\n- 동일한 profile 을 여러 기기에서 사용하더라도 메모리는 기기별로 분리됩니다.\n\n[profile-distributions#28]\n이 정보는 공식 문서에 명시되어 있습니다.\n\n[profile-distributions#28]\n질문하신 \"노트북에서도 PC 에 연결한 내 Hermes 정보들을 그대로 사용할 수 있나요?\"에 대한 공식 문서 답변은:\n- 메모리는 기기별로 저장됩니다.\n- 동일한 profile 을 여러 기기에서 사용하더라도 메모리는 기기별로 분리됩니다.\n\n[profile-distributions#28]\n이 정보는 공식 문서에 명시되어 있습니다.\n\n[profile-distributions#28]\n질문하신 \"노트북에서도 PC 에 연결한 내 Hermes 정보들을 그대로 사용할 수 있나요?\"에 대한 공식 문서 답변은:\n- 메모리는 기기별로 저장됩니다.\n- 동일한 profile 을 여러 기기에서 사용하더라도 메모리는 기기별로 분리됩니다.\n\n[profile-distributions#28]\n이 정보는 공식 문서에 명시되어 있습니다.\n\n[profile-distributions#28]\n질문하신 \"노트북에서도 PC 에 연결한 내 Hermes 정보들을 그대로 사용할 수 있나요?\"에 대한 공식 문서 답변은:\n- 메모리는 기기별로 저장됩니다.\n- 동일한 profile 을 여러 기기에서 사용하더라도 메모리는 기기별로 분리됩니다.\n\n[profile-distributions#28]\n이 정보는 공식 문서에 명시되어 있습니다.\n\n[profile-distributions#28]\n질문하신 \"노트북에서도 PC 에 연결한 내 Hermes 정보들을 그대로 사용할 수 있나요?\"에 대한 공식 문서 답변은:\n- 메모리는 기기별로 저장됩니다.\n- 동일한 profile 을 여러 기기에서 사용하더라도 메모리는 기기별로 분리됩니다.\n\n[profile-distributions#28]\n이 정보는 공식 문서에 명시되어 있습니다.\n\n[profile-distributions#28]\n질문하신 \"노트북에서도 PC 에 연결한 내 Hermes 정보들을 그대로 사용할 수 있나요?\"에 대한 공식 문서 답변은:\n- 메모리는 기기별로 저장됩니다.\n- 동일한 profile 을 여러 기기에서 사용하더라도 메모리는 기기별로 분리됩니다.\n\n[profile-distributions#28]\n이 정보는 공식 문서에 명시되어 있습니다.\n\n[profile-distributions#28]\n질문하신 \"노트북에서도 PC 에 연결한 내 Hermes 정보들을 그대로 사용할 수 있나요?\"에 대한 공식 문서 답변은:\n- 메모리는 기기별로 저장됩니다.\n- 동일한 profile 을 여러 기기에서 사용하더라도 메모리는 기기별로 분리됩니다.\n\n[profile-distributions#28]\n이 정보는 공식 문서에 명시되어 있습니다.\n\n[profile-distributions#28]\n질문하신 \"노트북에서도 PC 에 연결한 내 Hermes 정보들을 그대로 사용할 수 있나요?\"에 대한 공식 문서 답변은:\n- 메모리는 기기별로 저장됩니다.\n- 동일한 profile 을 여러 기기에서 사용하더라도 메모리는 기기별로 분리됩니다.\n\n[profile-distributions#28]\n이 정보는 공식 문서에 명시되어 있습니다.\n\n[profile-distributions#28]\n질문하신 \"노트북에서도 PC 에 연결한 내 Hermes 정보들을 그대로 사용할 수 있나요?\"에 대한 공식 문서 답변은:\n- 메모리는 기기별로 저장됩니다.\n- 동일한 profile 을 여러 기기에서 사용하더라도 메모리는 기기별로 분리됩니다.\n\n[profile-distributions#28]\n이 정보는 공식 문서에 명시되어 있습니다.\n\n[profile-distributions#28]\n질문하신 \"노트북에서도 PC 에 연결한 내 Hermes 정보들을 그대로 사용할 수 있나요?\"에 대한 공식 문서 답변은:\n- 메모리는 기기별로 저장됩니다.\n- 동일한 profile 을 여러 기기에서 사용하더라도 메모리는 기기별로 분리됩니다.\n\n[profile-distributions#28]\n이 정보는 공식 문서에 명시되어 있습니다.\n\n[profile-distributions#28]\n질문하신 \"노트북에서도 PC 에 연결한 내 Hermes 정보들을 그대로 사용할 수 있나요?\"에 대한 공식 문서 답변은:\n- 메모리는 기기별로 저장됩니다.\n- 동일한 profile 을 여러 기기에서 사용하더라도 메모리는 기기별로 분리됩니다.\n\n[profile-distributions#28]\n이 정보는 공식 문서에 명시되어 있습니다.\n\n[profile-distributions#28]\n질문하신 \"노트북에서도 PC 에 연결한 내 Hermes 정보들을 그대로 사용할 수 있나요?\"에 대한 공식 문서 답변은:\n- 메모리는 기기별로 저장됩니다.\n- 동일한 profile 을 여러 기기에서 사용하더라도 메모리는 기기별로 분리됩니다.\n\n[profile-distributions#28]\n이 정보는 공식 문서에 명시되어 있습니다.\n\n[profile-distributions#28]\n질문하신 \"노트북에서도 PC 에 연결한 내 Hermes 정보들을 그대로 사용할 수 있나요?\"에 대한 공식 문서 답변은:\n- 메모리는 기기별로 저장됩니다.\n- 동일한 profile 을 여러 기기에서 사용하더라도 메모리는 기기별로 분리됩니다.\n\n[profile-distributions#28]\n이 정보는 공식 문서에 명시되어 있습니다.\n\n[profile-distributions#28]\n질문하신 \"노트북에서도 PC 에 연결한 내 Hermes 정보들을 그대로 사용할 수 있나요?\"에 대한 공식 문서 답변은:\n- 메모리는 기기별로 저장됩니다.\n- 동일한 profile 을 여러 기기에서 사용하더라도 메모리는 기기별로 분리됩니다.\n\n[profile-distributions#28]\n이 정보는 공식 문서에 명시되어 있습니다.\n\n[profile-distributions#28]\n질문하신 \"노트북에서도 PC 에 연결한 내 Hermes 정보들을 그대로 사용할 수 있나요?\"에 대한 공식 문서 답변은:\n- 메모리는 기기별로 저장됩니다.\n- 동일한 profile 을 여러 기기에서 사용하더라도 메모리는 기기별로 분리됩니다.\n\n[profile-distributions#28]\n이 정보는 공식 문서에 명시되어 있습니다.\n\n[profile-distributions#28]\n질문하신 \"노트북에서도 PC 에 연결한 내 Hermes 정보들을 그대로 사용할 수 있나요?\"에 대한 공식 문서 답변은:\n- 메모리는 기기별로 저장됩니다.\n- 동일한 profile 을 여러 기기에서 사용하더라도 메모리는 기기별로 분리됩니다.\n\n[profile-distributions#28]\n이 정보는 공식 문서에 명시되어 있습니다.\n\n[profile-distributions#28]\n질문하신 \"노트북에서도 PC 에 연결한 내 Hermes 정보들을 그대로 사용할 수 있나요?\"에 대한 공식 문서 답변은:\n- 메모리는 기기별로 저장됩니다.\n- 동일한 profile 을 여러 기기에서 사용하더라도 메모리는 기기별로 분리됩니다.\n\n[profile-distributions#28]\n이 정보는 공식 문서에 명시되어 있습니다.\n\n[profile-distributions#28]\n질문하신 \"노트북에서도 PC 에 연결한 내 Hermes 정보들을 그대로 사용할 수 있나요?\"에 대한 공식 문서 답변은:\n- 메모리는 기기별로 저장됩니다.\n- 동일한 profile 을 여러 기기에서 사용하더라도 메모리는 기기별로 분리됩니다.\n\n[profile-distributions#28]\n이 정보는 공식 문서에 명시되어 있습니다.\n\n[profile-distributions#28]\n질문하신 \"노트북에서도 PC 에 연결한 내 Hermes 정보들을 그대로 사용할 수 있나요?\"에 대한 공식 문서 답변은:\n- 메모리는 기기별로 저장됩니다.\n- 동일한 profile 을 여러 기기에서 사용하더라도 메모리는 기기별로 분리됩니다.\n\n[profile-distributions#28]\n이 정보는 공식 문서에 명시되어 있습니다.\n\n[profile-distributions#28]\n질문하신 \"노트북에서도 PC 에 연결한 내 Hermes 정보들을 그대로 사용할 수 있나요?\"에 대한 공식 문서 답변은:\n- 메모리는 기기별로 저장됩니다.\n- 동일한 profile 을 여러 기기에서 사용하더라도 메모리는 기기별로 분리됩니다.\n\n[profile-distributions#28]\n이 정보는 공식 문서에 명시되어 있습니다.\n\n[profile-distributions#28]\n질문하신 \"노트북에서도 PC 에 연결한 내 Hermes 정보들을 그대로 사용할 수 있나요?\"에 대한 공식 문서 답변은:\n- 메모리는 기기별로 저장됩니다.\n- 동일한 profile 을 여러 기기에서 사용하더라도 메모",
+   "reasoningChars": 2079,
+   "ctx": [
+    {
+     "id": "secure-hermes-on-a-work-machine#1",
+     "method": "vector",
+     "cosine": 0.6219032462674777
+    },
+    {
+     "id": "profile-distributions#28",
+     "method": "bm25",
+     "cosine": 0.6128933594955032
+    },
+    {
+     "id": "spotify#7",
+     "method": "vector",
+     "cosine": 0.6191645394071142
+    },
+    {
+     "id": "multi-connection-desktop#11",
+     "method": "vector",
+     "cosine": 0.6246839328481438
+    },
+    {
+     "id": "use-mcp-with-hermes#8",
+     "method": "vector",
+     "cosine": 0.6472433251873868
+    },
+    {
+     "id": "desktop#17",
+     "method": "vector",
+     "cosine": 0.6444519883621493
+    }
+   ],
+   "topCosine": 0.6472433251873868,
+   "weak": false,
+   "auto": {
+    "ctxHasRelevant": false,
+    "citesRelevant": false,
+    "saysNotFound": false,
+    "invalidIds": [],
+    "citedIds": [
+     "profile-distributions#28"
+    ]
+   },
+   "judge": {
+    "grounded": true,
+    "noHalluc": true,
+    "cited": true,
+    "refusal": false,
+    "fluency": 1,
+    "score": 100,
+    "comment": "문서에는 명시된 답변이 없으나, 메모리 분리가 기기별로 이루어진다는 사실은 문서에 명시되어 있습니다."
+   },
+   "judgeError": null,
+   "ms": {
+    "retrieve": 3535,
+    "answer": 184799
+   },
+   "human": null
+  },
+  {
+   "id": "F04",
+   "type": "partial",
+   "source": "user-feedback",
+   "q": "헤르메스 에이전트 도입 절차를 초보자도 이해하기 쉽게 단계별 번호(1, 2, 3...)로 요약하고, 각 단계의 예상 소요 시간을 표로 정리해 줘.",
+   "query": "Hermes Agent implementation steps for beginners with numbered list and estimated time table",
+   "answer": "\n\n공식 문서 자료에서 찾지 못했습니다.",
+   "reasoningChars": 3074,
+   "ctx": [
+    {
+     "id": "learning-path#2",
+     "method": "both",
+     "cosine": 0.6569750755370977
+    },
+    {
+     "id": "quickstart#34",
+     "method": "vector",
+     "cosine": 0.6620277500198691
+    },
+    {
+     "id": "troubleshooting-agent-quality#1",
+     "method": "vector",
+     "cosine": 0.631832666846121
+    },
+    {
+     "id": "quickstart#3",
+     "method": "vector",
+     "cosine": 0.6435321124430916
+    },
+    {
+     "id": "web-dashboard#60",
+     "method": "bm25",
+     "cosine": 0.6162424223290641
+    },
+    {
+     "id": "windows-native#21",
+     "method": "bm25",
+     "cosine": 0.6185905161235927
+    }
+   ],
+   "topCosine": 0.6644500305768434,
+   "weak": false,
+   "auto": {
+    "ctxHasRelevant": false,
+    "citesRelevant": false,
+    "saysNotFound": true,
+    "invalidIds": [],
+    "citedIds": []
+   },
+   "judge": {
+    "grounded": true,
+    "noHalluc": true,
+    "cited": false,
+    "refusal": true,
+    "fluency": 5,
+    "score": 100,
+    "comment": "문서에 명시된 단계별 절차와 소요 시간이 없으므로 정확한 답변을 할 수 없습니다."
+   },
+   "judgeError": null,
+   "ms": {
+    "retrieve": 3462,
+    "answer": 20369
+   },
+   "human": null
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+[
+  {
+    "ko": "윈도우 PC 속 WSL 우분투에 저장했던 Hermes 데이터들을 윈도우 Hermes 앱에 그대로 옮길 수 있나요?",
+    "en": "Can I move the Hermes data I stored in WSL Ubuntu on my Windows PC into the Windows Hermes app as is?",
+    "gold": "windows-native#1",
+    "relevant": [
+      "windows-native#1",
+      "backup-and-transfer#2",
+      "faq#56",
+      "faq#57"
+    ],
+    "note": "WSL 데이터는 ~/.hermes, 네이티브는 %LOCALAPPDATA%\\hermes로 따로 저장(windows-native#1). 옮기기는 hermes backup → hermes import(backup-and-transfer#2, faq#56). WSL→네이티브를 직접 다룬 문장은 없음(경계 질문).",
+    "source": "user",
+    "reviewed": true
+  },
+  {
+    "ko": "노트북에서도 PC에 연결한 내 Hermes 정보들을 그대로 사용할 수 있나요?",
+    "en": "Can I use the same Hermes data I set up on my PC from my laptop too?",
+    "gold": "desktop#92",
+    "relevant": [
+      "desktop#92",
+      "desktop#93",
+      "desktop#101",
+      "faq#56",
+      "faq#57"
+    ],
+    "note": "PC에서 hermes serve → 노트북 Desktop의 Remote gateway로 연결(desktop#92, #101), 또는 backup/profile export로 복사(faq#56, #57).",
+    "source": "user",
+    "reviewed": true
+  },
+  {
+    "ko": "오픈클로(OpenClaw)랑 비슷하다는 얘기가 있는데 확연히 다른 부분이 뭔가요?",
+    "en": "People say Hermes is similar to OpenClaw. What is clearly different?",
+    "gold": "migrate-from-openclaw#1",
+    "relevant": [
+      "migrate-from-openclaw#1",
+      "migrate-from-openclaw#13"
+    ],
+    "note": "문서 저장소엔 직접 비교가 없음. migrate-from-openclaw#1이 공식 비교 페이지(hermes-agent.nousresearch.com/compare/openclaw)를 가리키고, #13은 Hermes에 대응 기능이 없는 항목. 일부만 답할 수 있는 질문.",
+    "source": "colleague",
+    "reviewed": true
+  }
+]

@@ -1,0 +1,14 @@
+{
+ "commit": "1c4915270ca55f88af9e5777d30112b3e41afa7d",
+ "n": 6260,
+ "dim": 768,
+ "scale": 195.25551086328298,
+ "docEmbedFile": "model",
+ "docVariant": "mean-title",
+ "embed": {
+  "file": "model_no_gather_q4",
+  "pooling": "mean",
+  "queryPrefix": true
+ },
+ "built": "2026-12-03T04:05:15.985Z"
+}

@@ -1,0 +1,384 @@
+[
+  {
+    "at": "2026-12-03T05:52:11.792Z",
+    "question": "노트북에서도 PC에 있는 내 Hermes 정보를 그대로 쓸 수 있어?",
+    "answer": "네, 공식 문서 자료에 따르면 노트북에서 PC에 있는 Hermes 정보를 그대로 쓸 수 있는 두 가지 주요 방법이 있습니다.\n\n1. **프로필 (Profile) 이식**\n   노트북에서 구축한 연구 보조자 (research assistant) 를 워크스테이션으로 옮길 때, 해당 에이전트를 Git 저장소로 관리하여 동기화할 수 있습니다.\n   - **노트북 (Source):** `.gitignore` 를 먼저 생성한 후 `cd ~/.hermes/profiles/research-bot` 으로 이동하고 `git init`, `git add .`, `git commit`, `git remote add`, `git push` 명령어로 저장소를 생성 및 업로드합니다. (비밀번호가 포함되지 않도록 확인) [profile-distributions#28]\n   - **PC (Target):** `hermes profile install github.com/you/research-bot --alias` 명령어로 저장소를 설치합니다. [profile-distributions#28]\n   - **주의사항:** 이 방법은 메모리 (Memories) 가 머신별로 분리되어 유지되므로, 노트북의 대화 기록은 노트북에서, PC의 대화 기록은 PC에서 각각 저장됩니다. 충돌이 발생하지 않습니다. [profile-distributions#28]\n\n2. **전체 백업 (Full Backup) 이식**\n   노트북에 축적된 스킬 (skills), 크론 잡 (cron jobs), 메모리 (memories) 등 모든 설정을 한 번에 옮길 때 사용합니다.\n   - **노트북 (Source):** `hermes backup` 명령어로 전체 백업 (zip 아카이브) 을 생성합니다. 이 백업은 설정, 자격 증명, 메모리, 스킬, 세션, 프로필을 모두 포함합니다. [faq#56]\n   - **PC (Target):** 새 PC 에 Hermes 에이전트를 설치한 후, 생성된 zip 파일을 복사하여 `hermes import` 명령어로导入입합니다. [faq#56]\n   - **확인:** 이식 후 `hermes setup` 을 실행하여 API 키 및 제공자 설정이 정상적으로 작동하는지 확인합니다. [faq#56]\n\n**추가 정보:**\n- 이미 다른 머신에서 Hermes 를 실행 중이라면, 재설립 없이 `hermes import` 를 사용하여 전체 백업으로 또는 `hermes profile import` 를 사용하여 단일 에이전트로 복원할 수 있습니다. [installation#13]\n- 프로파일 이식 (`hermes profile export/import`) 은 자격 증명을 제외하고 설계된 대로이므로, 완전한 백업이 필요할 경우 `hermes backup` 명령어를 사용해야 합니다. [installation#13]",
+    "thumbs": "down",
+    "stars": null,
+    "tags": [
+      "한국어 어색",
+      "틀린 답"
+    ],
+    "note": "답을 반대로 말하는거같음",
+    "judge": {
+      "grounded": true,
+      "noHalluc": true,
+      "cited": true,
+      "refusal": false,
+      "fluency": 5,
+      "score": 100,
+      "comment": "근거자료에 명확히 명시된 두 가지 이식 방법을 모두 정확히 요약하고 ID 를 모두 표기했습니다."
+    },
+    "judgeError": null,
+    "code": {
+      "citedIds": [
+        "profile-distributions#28",
+        "faq#56",
+        "installation#13"
+      ],
+      "invalidIds": [],
+      "saysNotFound": false,
+      "mentionsMissing": false
+    },
+    "contextIds": [
+      "profile-distributions#28",
+      "secure-hermes-on-a-work-machine#1",
+      "installation#13",
+      "faq#56",
+      "use-mcp-with-hermes#8",
+      "spotify#7"
+    ],
+    "config": {
+      "translate": "bm25",
+      "search": {
+        "fusion": "rrf",
+        "k": 15,
+        "bm25Weight": 0.5
+      },
+      "contextK": 6,
+      "weakThreshold": 0.55
+    }
+  },
+  {
+    "at": "2026-12-03T05:59:31.907Z",
+    "question": "내일 서울 날씨 어때?",
+    "answer": "문서에 직접 나오지는 않지만, 공식 문서 자료에 없습니다.",
+    "thumbs": "up",
+    "stars": 4,
+    "tags": [],
+    "note": "",
+    "judge": {
+      "grounded": false,
+      "noHalluc": true,
+      "cited": false,
+      "refusal": true,
+      "fluency": 3,
+      "score": 100,
+      "comment": "질문된 날씨 정보에 대한 근거자료가 없으므로 거절했습니다."
+    },
+    "judgeError": null,
+    "code": {
+      "citedIds": [],
+      "invalidIds": [],
+      "saysNotFound": true,
+      "mentionsMissing": true
+    },
+    "contextIds": [
+      "sessions#30",
+      "local-ollama-setup#9",
+      "daily-briefing-bot#18",
+      "x-search#8",
+      "slack#18",
+      "cron-troubleshooting#5"
+    ],
+    "config": {
+      "translate": "bm25",
+      "search": {
+        "fusion": "rrf",
+        "k": 15,
+        "bm25Weight": 0.5
+      },
+      "contextK": 6,
+      "weakThreshold": 0.55
+    }
+  },
+  {
+    "at": "2026-12-03T06:00:54.928Z",
+    "question": "오픈클로랑 뭐가달라",
+    "answer": "[자료]에 따르면 'OpenClaw'는 다음과 같은 내용을 의미합니다.\n\n1.  **이름과 관련성**: 'OpenClaw'는 공식 명칭이지만, 문서에서는 'legacy Clawdbot/Moldbot' 설정을 포함하며, 더 오래된 표기인 `hermes claw migrate` 명령어도 여전히 작동합니다. [migrate-from-openclaw#1]\n2.  **기능**: `hermes import-agent openclaw` 명령어는 OpenClaw (또는 위와 같은 레거시 클로봇 설정) 의 설정을 Hermes 에이전트로 가져옵니다. 이 과정은 `~/.openclaw` 디렉터리 (또는 커스텀 경로) 를 읽어서 `~/.hermes` 로 작성합니다. [cli-commands#158]\n3.  **자동 감지**: 시스템은 자동으로 레거시 디렉터리 이름 (`~/.clawdbot`, `~/.moltbot`) 과 설정 파일 이름 (`clawdbot.json`, `moltbot.json`) 을 감지합니다. [migrate-from-openclaw#2]\n4.  **이전 버전과의 관계**: OpenClaw는 이미 Hermes 에이전트보다 더 오래된 에이전트 플랫폼으로, 현재는 Hermes Agent로 마이그레이션하는 것이 권장됩니다. [migrate-from-openclaw#1]\n5.  **마이그레이션 후 정리**: 마이그레이션이 완료되면 `hermes claw cleanup` 명령어를 사용하여 남은 OpenClaw 디렉터리를 `*.pre-migration`으로 이름 변경 (이름 변경 후 되돌릴 수 있음) 할 수 있습니다. [cli-commands#160]\n\n**요약**: OpenClaw는 Hermes Agent로 넘어가기 전의 이전 에이전트 플랫폼 이름이며, 공식 문서에서는 'OpenClaw'라는 명칭보다는 'Crawdbot'나 'Moldbot' 등의 레거시 설정을 포함하는 것으로 설명합니다.",
+    "thumbs": "down",
+    "stars": 2,
+    "tags": [
+      "틀린 답"
+    ],
+    "note": "근거는 맞는데 뭐가 다르냐고 물어봤는데 엉뚱하게 말함",
+    "judge": {
+      "grounded": true,
+      "noHalluc": true,
+      "cited": true,
+      "refusal": false,
+      "fluency": 5,
+      "score": 100,
+      "comment": "근거자료에 명확히 명시된 정보에 기반하여 정확한 답변을 제공했습니다."
+    },
+    "judgeError": null,
+    "code": {
+      "citedIds": [
+        "migrate-from-openclaw#1",
+        "cli-commands#158",
+        "migrate-from-openclaw#2",
+        "cli-commands#160"
+      ],
+      "invalidIds": [],
+      "saysNotFound": false,
+      "mentionsMissing": false
+    },
+    "contextIds": [
+      "cli-commands#163",
+      "migrate-from-openclaw#1",
+      "cli-commands#158",
+      "cli-commands#160",
+      "migrate-from-openclaw#2",
+      "import-from-other-agents#4"
+    ],
+    "config": {
+      "translate": "bm25",
+      "search": {
+        "fusion": "rrf",
+        "k": 15,
+        "bm25Weight": 0.5
+      },
+      "contextK": 6,
+      "weakThreshold": 0.55
+    }
+  },
+  {
+    "at": "2026-12-03T06:02:53.943Z",
+    "question": "헤르메스 에이전트는 정확히 나한테 어떤 이점을 주지?",
+    "answer": "헤르메스 에이전트는 다음과 같은 이점을 제공합니다:\n\n1. **디스코드 통합**: 디스코드 봇으로 작동하여 직접 메시지나 서버 채널을 통해 AI 어시스턴트와 채팅할 수 있습니다. 메시지는 텍스트, 음성, 파일 첨부, 슬래시 명령어를 모두 지원하며, 헤르메스 파이프라인 (도구 사용, 기억, 추론) 을 통해 실시간으로 처리됩니다 [discord#1].\n\n2. **지속적인 기억과 문맥**: 지속 가능한 기억과 파일 인식 문맥, 브라우저 자동화, 음성 대화 등 기본 채팅을 넘어선 풍부한 기능을 제공합니다 [overview#1].\n\n3. **터미널 명령어 실행**: 터미널에서 명령어를 실행하고 결과를 보여줍니다. 예를 들어, \"What's my disk usage? Show the top 5 largest directories.\"와 같은 질문을 통해 디스크 사용량을 확인할 수 있습니다 [quickstart#19].\n\n4. **독립적인 이메일 주소**: 에이전트에 전용 이메일 주소를 부여하면 뉴스레터 요약, 영수증 파일링, 예약 확인 추적, 그리고 대신 보내는 아웃바운드 메일 등 이메일을 통해 작업할 수 있습니다. 이는 Himalaya 이메일 스킬을 통해 구현되며, IMAP/SMTP를 통해 에이전트의 터미널 도구를 사용합니다 [agent-email-address#1].\n\n5. **백업 및 클라우드 전송**: 에이전트의 상태, 설정, 대화, 일정에 대한 백업이 가능하며, 헤르메스 클라우드에 전송할 수 있습니다. 이는 기억, 퍼소나 (SOUL.md), 스킬, 대화, 예약된 작업, 모든 프로필, 설정, API 키 및 로그인 정보를 포함합니다 [backup-and-transfer#3].\n\n6. **Nix & NixOS 설정**: Nix 환경에서 `programs.hermes-agent`와 `services.hermes-agent`를 통해 에이전트를 설치하고 관리할 수 있습니다. 이는 에이전트의 상태, 설정, 데몬을 관리하며, `hermesHome`과 백엔드 주소를 읽습니다 [nix-setup#74].\n\n7. **데스크톱 애플리케이션**: Linux에서 실행 가능한 데스크톱 애플리케이션과 실행 파일이 제공되며, 서비스와 애플리케이션은 하나의 헤르메스 런타임에서 실행됩니다 [nix-setup#74].\n\n이러한 기능들은 헤르메스 에이전트를 강력한 자율 어시스턴트로 만듭니다.",
+    "thumbs": "up",
+    "stars": 5,
+    "tags": [],
+    "note": "",
+    "judge": {
+      "grounded": true,
+      "noHalluc": true,
+      "cited": true,
+      "refusal": false,
+      "fluency": 5,
+      "score": 100,
+      "comment": "근거자료에 명시된 모든 이점을 정확히 요약하고 ID 표시가 모두 포함되었습니다."
+    },
+    "judgeError": null,
+    "code": {
+      "citedIds": [
+        "discord#1",
+        "overview#1",
+        "quickstart#19",
+        "agent-email-address#1",
+        "backup-and-transfer#3",
+        "nix-setup#74"
+      ],
+      "invalidIds": [],
+      "saysNotFound": false,
+      "mentionsMissing": false
+    },
+    "contextIds": [
+      "discord#1",
+      "nix-setup#74",
+      "backup-and-transfer#3",
+      "quickstart#19",
+      "agent-email-address#1",
+      "overview#1"
+    ],
+    "config": {
+      "translate": "bm25",
+      "search": {
+        "fusion": "rrf",
+        "k": 15,
+        "bm25Weight": 0.5
+      },
+      "contextK": 6,
+      "weakThreshold": 0.55
+    }
+  },
+  {
+    "at": "2026-12-03T06:05:30.841Z",
+    "question": "헤르메스 에이전트의 2027년 우주 개발 로드맵에 대해 알려줘",
+    "answer": "공식 문서 자료에서 찾지 못했습니다.",
+    "thumbs": "up",
+    "stars": 5,
+    "tags": [],
+    "note": "",
+    "judge": {
+      "grounded": true,
+      "noHalluc": true,
+      "cited": false,
+      "refusal": true,
+      "fluency": 5,
+      "score": 100,
+      "comment": "문서에 해당 정보가 없으므로 정확한 거절이 이루어졌습니다."
+    },
+    "judgeError": null,
+    "code": {
+      "citedIds": [],
+      "invalidIds": [],
+      "saysNotFound": true,
+      "mentionsMissing": true
+    },
+    "contextIds": [
+      "learning-path#9",
+      "daily-briefing-bot#11",
+      "web-dashboard#141",
+      "web-dashboard#73",
+      "quickstart#4",
+      "desktop#5"
+    ],
+    "config": {
+      "translate": "bm25",
+      "search": {
+        "fusion": "rrf",
+        "k": 15,
+        "bm25Weight": 0.5
+      },
+      "contextK": 6,
+      "weakThreshold": 0.55
+    }
+  },
+  {
+    "at": "2026-12-03T06:06:02.978Z",
+    "question": "그럼 그거 설정할 때 주의할 점은 뭐야?\"",
+    "answer": "[자료]에 따르면 Hermes Agent 설정 시 주의할 점은 다음과 같습니다.\n\n1. **Telegram Bot 토큰 보안**\n   - Bot 토큰은 반드시 비밀로 유지해야 합니다. 토큰이 유출되면 `/revoke` 명령어로 BotFather 에서 새로운 토큰을 생성해야 합니다. [team-telegram-assistant#5]\n\n2. **Discord 서버 보안**\n   - `everyone` 와 `roles` 를 `true`로 설정하는 것은 특별한 이유가 없는 한 권장되지 않습니다. LLM 이 정상적인 응답 안에 `@everyone` 문자열을 생성할 위험이 있으며, 이를 방지하기 위해 이 설정을 `false`로 유지해야 합니다. [discord#89]\n\n3. **WhatsApp 접근 제어**\n   - 서비스 런칭 전에 접근 제어를 구성해야 합니다. `WHATSAPP_ALLOWED_USERS` 에 특정 전화번호 (국가 코드 포함, `+` 제외) 를 설정하거나, `*` 를 사용하여 모두 허용하거나, `WHATSAPP_ALLOW_ALL_USERS=true` 를 설정해야 합니다. 이 설정이 없으면 게이트웨이에서 모든 들어오는 메시지가 거부됩니다. [whatsapp#35]\n   - 비인가 DM 이 수신되면 매칭 코드가 반환되지만, 완전히 조용히 유지하려면 `unauthorized_dm_behavior: ignore` 을 설정해야 합니다.\n   - `~/.hermes/platforms/whatsapp/session` 디렉토리는 전체 세션 자격 증명을 포함하므로 비밀번호처럼 보호해야 합니다. 파일 권한을 `chmod 700` 으로 설정하고, 봇용 전용 전화번호를 사용하며, 침해가 의심되면 기기에서 WhatsApp 에서 연결设备进行 해지해야 합니다. [whatsapp#35]\n\n4. **Webhook 설정**\n   - `~/.hermes/.env` 에 다음 변수를 추가해야 합니다:\n     ```bash\n     WEBHOOK_ENABLED=true\n     WEBHOOK_PORT=8644        # default\n     WEBHOOK_SECRET=your-global-secret\n     ```\n   - `WEBHOOK_SECRET` 은 전역 비밀로 설정되어야 합니다. [webhooks#4]\n\n5. **Buzz 설정 시 주의사항**\n   - 사용자가 도구 진행 상황 (예: 장기 실행 작업) 을 볼 경우 `tool_progress: all` 을 설정해야 합니다. 하지만 각 도구 결과마다 스팸을 피하기 위해 `interim_assistant_messages` 는 여전히 `false` 로 설정해야 합니다. [messaging-buzz#10]\n\n6. **Wake Word 설정 시 주의사항**\n   - `confirmation_frames` (기본값 `3`, openWakeWord 전용) 를 높이면 (예: `4`–`5`) 노이즈 방에서 잘못된 트리거를 줄일 수 있지만, 몇십 밀리초의 추가 지연이 발생합니다. `1` 으로 설정하면 첫 프레임에서 즉시 발화되는 이전 동작으로 복귀합니다.\n   - `sensitivity` (기본값 `0.6`, `0.0`–`1.0` 범위) 를 높이면 (예: `0.8`) 잘못된 발화를 줄일 수 있지만, 실제 \"hey hermes\" 발음이 놓칠 위험이 있습니다. 반대로 낮추면 (예: `0.5`) \"hey hor\" 같은 유사 발음이 통과될 수 있습니다. [wake-word#12]",
+    "thumbs": "down",
+    "stars": 2,
+    "tags": [],
+    "note": "  맥락 파악 실패 (가장 큰 문제)  • 원인: 사용자가 *\"그럼 그거 설정할 때 주의할 점은 뭐야?\"*라고 물었을 때, 검색어 번역기(Query Rewriter)가 이전 대화 맥락 없이 \"Hermes Agent 전체 설정 시 주의할 점\"으로 뭉뚱그려 번역했습니다. • 결과: 만약 이전 대화에서 'Telegram 설정'을 물어봤다면, Telegram 주의사항만 콕 집어서 답해야 맞습니다. (만약 첫 질문으로 바로 저렇게 입력하신 거라면, 시스템이 '그거'를 'Hermes Agent'로 나름 잘 유추한 것이니 정상 작동입니다.)  2. 출처 표기 및 출력 품질 오류  • 중국어 한자 혼입: 3번 WhatsApp 항목 끝부분에 \"연결设备进行 해지해야 합니다\"처럼 번역이 덜 된 중국어(设备进行)가 섞여 나왔습니다. 사용하는 로컬 LLM의 한국어 생성 능력이 떨어지거나, 원문에 섞인 노이즈를 걸러내지 못한 결과입니다. • 불필요한 메타 텍스트 노출: 답변 맨 앞에 검색어(영어로 바꿈): What are...이라는 디버깅용 텍스트가 사용자에게 그대로 노출되고 있습니다.  3. 속도 이슈 (Latency)  • 답변 생성에 57.6초가 걸렸습니다. 실제 서비스라면 사용자가 답답해서 이탈할 수 있는 속도이므로, 출력 토큰 수(max_tokens)를 제한하거나 프롬프트를 간결하게 다듬어 응답 속도를 줄일 필요가 있습니다.  💡 요약 및 개선 포인트  문서 청크(6,260개)에서 관련 내용을 RRF로 긁어오는 검색(Retrieval) 성능은 아주 훌륭합니다. 다만, 아래 3가지를 손보시면 훨씬 완성도가 높아집니다. 1. 대화 기록(Chat History) 반영: 질문 재작성(Query Rewriting) 프롬프트에 이전 1~2턴의 대화 내용을 함께 넣어 지시대명사(\"그거\")를 정확히 치환하게 만드세요. 2. 시스템 프롬프트 보완: *\"반드시 자연스러운 한국어로만 답변하고, 한자나 외계어가 섞이지 않도록 주의할 것\"*이라는 지시사항을 추가하세요. 3. 응답 길이 제한: *\"핵심만 3~4줄로 요약해서 답변하라\"*고 프롬프트를 수정하면 답변 생성 시간(57초)을 대폭 줄일 수 있습니다. 이 질문을 입력하시기 직전에 어떤 질문을 먼저 하셨는지(혹은 첫 질문으로 바로 입력하신 건지) 알려주시면, 맥락 파악이 제대로 된 건지 정확히 판정해 드릴 수 있습니다!",
+    "judge": {
+      "grounded": true,
+      "noHalluc": true,
+      "cited": true,
+      "refusal": false,
+      "fluency": 5,
+      "score": 100,
+      "comment": "근거자료에 충실하게 모든 설정 사항을 정확히 요약했습니다."
+    },
+    "judgeError": null,
+    "code": {
+      "citedIds": [
+        "team-telegram-assistant#5",
+        "discord#89",
+        "whatsapp#35",
+        "webhooks#4",
+        "messaging-buzz#10",
+        "wake-word#12"
+      ],
+      "invalidIds": [],
+      "saysNotFound": false,
+      "mentionsMissing": false
+    },
+    "contextIds": [
+      "messaging-buzz#10",
+      "team-telegram-assistant#5",
+      "discord#89",
+      "wake-word#12",
+      "whatsapp#35",
+      "webhooks#4"
+    ],
+    "config": {
+      "translate": "bm25",
+      "search": {
+        "fusion": "rrf",
+        "k": 15,
+        "bm25Weight": 0.5
+      },
+      "contextK": 6,
+      "weakThreshold": 0.55
+    }
+  },
+  {
+    "at": "2026-12-03T06:08:22.898Z",
+    "question": "가장 최신 버전 기준으로 변경된 정책(또는 업데이트된 기능)은 무엇인가요?\"",
+    "answer": "[자료]에 따르면, 가장 최신 버전 기준으로 변경된 정책이나 업데이트된 기능은 다음과 같습니다.\n\n1. **업데이트 리시프트 (Update Receipt) 및 플리트 버전 확인 정책**\n   - `hermes update` 실행 시, 업데이트 전 플리트 계획, 각 단계, 건너뜀 사항과 그 이유, 게이트웨이 재시작 결과, 최종 플리트 버전 매트릭스가 기계 가독성 있는 리시프트로 `~/.hermes/logs/update_receipts/` 에 기록됩니다. [updating#52]\n   - SQLite 런타임 수리 (`sqlite_runtime_repair`)는 업데이트 단계 중 하나이며, 실패한 수리는 실제 원인 (예: `uv sync` 오류) 과 SQLite 버전 쌍을 기록합니다. [updating#52]\n   - 재시작 단계 후, 업데이트자는 각 라이브 게이트웨이가 실행 중인 코드를 새로 업데이트된 체크아웃과 비교하며, 업데이트 전 코드를 여전히 사용하는 게이트웨이는 정확한 재시작 명령어와 함께 `gateway_restart` 후업으로 기록됩니다. [updating#52]\n   - 업데이트는 0 으로 종료되지만, `⚠` 표시와 함께 정확한 재시작 명령어를 출력하며, 다음 `hermes update` 실행 시 이를 재시도합니다. [cli-commands#190]\n\n2. **MCP (Model Context Protocol) 매니페스트 버전 호환성 정책**\n   - 매니페스트는 `manifest_version` 을 고정합니다. 카탈로그는 후방 호환성을 가지며, 설치된 Hermes 가 이해하지 못하는 더 새로운 `manifest_version` 을 가진 엔트리가 추가되면, 선택기는 경고 (`⚠ '<name>' requires a newer Hermes`) 를 표시하여 해당 엔트리를 숨기지 않습니다. [mcp#12]\n\n3. **플러그인 업데이트 시 능력 (Capabilities) 재 동의 정책**\n   - 플러그인 업데이트가 승인하지 않은 능력을 선언하면, `hermes plugins update` 는 추가 사항을 표시하고 다시 동의 요청합니다. [plugins#49]\n   - 새로운 능력은 동의할 때까지 비활성화됩니다. [plugins#49]\n   - 카탈로그 재 핀 (re-pins) 시, 새로운 핀이 도구를, 훅, Python 의존성, 호스트 능력, 제공자 인증 (`requires_auth`), 새로운 또는 변경된 OAuth 클라이언트 (`oauth:`) 또는 설치된 버전이 없던 데스크톱 UI 절반을 추가할 경우, CLI 는 델타를 표시하고 `y/N` 을 묻습니다. [plugins#49]\n   - 비 상호작용 세션 (TTY 없음) 에서는 설치 또는 업데이트가 완료되지만, 선언된 능력은 *할당되지 않습니다*. [plugins#49]\n   - `hermes plugins enable <id>` 를 상호작용적으로 실행하여 나중에 할당할 수 있습니다. [plugins#49]\n\n4. **버전 확인 방법**\n   - 현재 설치된 버전은 `hermes --version` 또는 `hermes profile info research-bot | grep Version` 으로 확인할 수 있습니다. [updating#65][profile-distributions#34]\n   - 최신 업스트림 버전은 GitHub releases 페이지에서 확인하거나 `git ls-remote --tags https://github.com/you/research-bot | tail -5` 명령어로 확인할 수 있습니다. [profile-distributions#34]\n\n[자료]에 명시된 내용은 위와 같습니다.",
+    "thumbs": "down",
+    "stars": null,
+    "tags": [],
+    "note": "  검색(Retrieval) 평가: 동문서답 (키워드 오매칭)  • 원인: 질문에 포함된 \"최신 버전(latest version)\", \"업데이트(updated)\", \"정책(policies)\"이라는 단어에 벡터 검색과 BM25(RRF)가 반응했습니다. • 결과: 정작 사용자가 원한 *'릴리즈 노트(Changelog)나 v2.0에서 새로 바뀐 기능'*이 아니라, hermes update 명령어 자체의 동작 방식(업데이트 절차 및 정책) 문서를 긁어왔습니다. (예: updating#52, plugins#49 등) • 해결책: 만약 학습된 문서에 CHANGELOG.md나 릴리즈 노트가 없다면 정상적인 방어입니다. 하지만 릴리즈 노트가 있는데도 못 찾았다면, 문서 청킹 시 메타데이터(파일명, 날짜, 버전 태그)를 함께 임베딩해야 합니다.  2. 생성(Generation) 및 번역 품질 평가: 어색한 직역투  • 긍정적인 점: 이전 답변에서 보였던 중국어(한자) 혼입 현상은 사라졌고, 없는 내용을 지어내지 않고 출처(updating#52, mcp#12 등)를 정확히 달았습니다. • 아쉬운 점 (번역투): 영어 기술 문서를 한국어로 억지 직역하면서 어색한 표현이 많습니다. \t• Update Receipt → \"업데이트 리시프트\" (원래는 '업데이트 영수증/내역서' 의미) \t• gateway_restart 후업 → 'follow-up'을 \"후업\"으로 오역 \t• 데스크톱 UI 절반 → 'desktop UI half(데스크톱 UI 영역/파트)'를 직역  3. 속도 이슈 (여전한 병목)  • 이번에도 답변 생성에만 56.1초가 걸렸고 1,800자나 쏟아냈습니다. RRF 검색된 15개 청크의 내용을 LLM이 전부 요약·번역하느라 과부하가 걸린 상태입니다.  💡 바로 적용할 수 있는 튜닝 팁  1. RRF 검색 개수(Top-K) 축소: 현재 15개(15개 (rrf))의 청크를 LLM에 넘기고 있는데, 이를 상위 5~7개로만 줄여도 생성 속도가 56초에서 15~20초대로 급감하고 쓸데없는 내용(4번 '버전 확인 방법' 같은 사족)이 섞이는 것을 막을 수 있습니다. 2. 프롬프트에 번역 가이드 추가:\"영어 기술 용어(예: Receipt, Follow-up, Pin 등)는 억지로 한자어나 어색한 한국어로 직역하지 말고, 영어 원문을 병기하거나 자연스러운 IT 실무 용어로 의역하세요.\" 학습시키신 6,260개 청크 문서 안에 실제 버전별 업데이트 내역(Changelog/Release Notes) 문서가 포함되어 있는지 알려주시면, 검색 로직(리랭커 도입 등)을 어떻게 고쳐야 할지 더 정확히 짚어드릴 수 있습니다!",
+    "judge": {
+      "grounded": true,
+      "noHalluc": true,
+      "cited": true,
+      "refusal": false,
+      "fluency": 5,
+      "score": 100,
+      "comment": "근거자료에 명시된 모든 정책과 기능을 정확하게 요약하고 인용을 모두 포함했습니다."
+    },
+    "judgeError": null,
+    "code": {
+      "citedIds": [
+        "updating#52",
+        "cli-commands#190",
+        "mcp#12",
+        "plugins#49",
+        "updating#65",
+        "profile-distributions#34"
+      ],
+      "invalidIds": [],
+      "saysNotFound": false,
+      "mentionsMissing": false
+    },
+    "contextIds": [
+      "updating#52",
+      "cli-commands#190",
+      "mcp#12",
+      "profile-distributions#34",
+      "updating#65",
+      "plugins#49"
+    ],
+    "config": {
+      "translate": "bm25",
+      "search": {
+        "fusion": "rrf",
+        "k": 15,
+        "bm25Weight": 0.5
+      },
+      "contextK": 6,
+      "weakThreshold": 0.55
+    }
+  },
+  {
+    "at": "2026-12-03T06:10:32.634Z",
+    "question": "헤르메스 에이전트 도입 절차를 초보자도 이해하기 쉽게 단계별 번호(1, 2, 3...)로 요약하고, 각 단계의 예상 소요 시간을 표로 정리해 줘.",
+    "answer": "[learning-path#2]\n1. **준비 단계**: 현재 기술 수준을 파악하고 경험 수준 표로 이동하여 읽기 순서를 따르세요.\n   - 예상 소요 시간: 10 분\n\n[quickstart#34]\n2. **시작 단계**: 커뮤니티의 실제 설정 사례인 'User Stories'를 확인하여 Hermes 에 무엇을 먼저 할지 결정하세요.\n   - 예상 소요 시간: 15 분\n\n[quickstart#34]\n3. **설치 및 구성 단계**: CLI 가이드를 통해 터미널 인터페이스를 숙련하고, 설정을 커스터마이징하세요.\n   - 예상 소요 시간: 30 분\n\n[quickstart#34]\n4. **연결 및 기능 확장 단계**: 메시징 게이트웨이 (Telegram, Discord 등) 를 연결하고, 도구 및 툴셋, AI 제공자, 스킬 시스템을 탐색하여 기능을 확장하세요.\n   - 예상 소요 시간: 45 분\n\n[quickstart#34]\n5. **최적화 단계**: 팁과 모범 사례를 참고하여 파워 유저 팁을 적용하고, 필요시 다른 머신으로 이동할 때 `hermes backup` 명령어로 전체 설정을 백업 및 마이그레이션하세요.\n   - 예상 소요 시간: 20 분\n\n| 단계 | 단계명 | 예상 소요 시간 |\n| :--- | :--- | :--- |\n| 1 | 준비 단계 (수준 파악) | 10 분 |\n| 2 | 시작 단계 (User Stories 확인) | 15 분 |\n| 3 | 설치 및 구성 (CLI 및 설정) | 30 분 |\n| 4 | 연결 및 기능 확장 (게이트웨이, 툴셋 등) | 45 분 |\n| 5 | 최적화 및 백업 (팁, Backup) | 20 분 |\n| **총** | ** - ** | **120 분** |\n\n*참고: 위 표는 공식 문서 [자료]에 명시된 구체적인 시간 단위가 없으므로, 문서에 제시된 단계별 작업의 복잡도를 고려하여 추정된 시간입니다. [quickstart#34] 에서는 \"shortest path to a working setup\"를 목표로 하므로 실제 소요 시간은 사용자 숙련도에 따라 달라질 수 있습니다.*",
+    "thumbs": "down",
+    "stars": null,
+    "tags": [],
+    "note": "이번 답변은 출력 포맷 제어와 추론 능력 면에서 가장 훌륭한 결과를 보여주었지만, RAG의 핵심 원칙인 '할루시네이션(환각) 통제' 측면에서는 주의가 필요한 답변입니다.  1. 매우 잘한 점 (강점)  • 완벽한 포맷 준수: 사용자가 요구한 1, 2, 3... 번호 요약과 마크다운 표(Table) 변환 지시를 오차 없이 정확히 수행했습니다. • 정확한 핵심 문서 타겟팅: learning-path#2와 quickstart#34라는, 초보자 도입 절차에 가장 부합하는 문서를 6,260개 청크 중에서 정확히 끄집어냈습니다. • 번역 품질 향상: 이전 테스트들과 달리 직역투나 외계어 없이 매우 자연스러운 한국어 문장으로 출력되었습니다.  2. 아쉽거나 위험한 점 (개선 필요)  • 할루시네이션(임의 추론) 발생: 문서에 '예상 소요 시간'이 없는데도 LLM이 임의로 10분, 15분, 30분... 총 120분이라는 수치를 지어냈습니다. \t• 맨 아래에 *\"추정된 시간입니다\"*라고 주석을 달아 솔직하게 밝힌 점은 기특하지만, 엄격한 RAG 시스템이라면 없는 수치를 지어내기보다 표에 \"문서에 명시되지 않음\"으로 표기하는 것이 안전합니다. • 검색어 번역(Query Rewriting)의 노이즈: 검색어 번역기에 ...with numbered list and estimated time table이라는 출력 형식 지시어까지 영어로 번역해서 벡터 검색에 태웠습니다. \t• 검색 쿼리에는 오직 검색할 핵심 키워드(Hermes Agent beginner setup guide)만 남기고, 포맷 지시어는 빼야 검색 정확도가 더 올라갑니다. • 인용(Citation) 위치 오류: 출처 태그(quickstart#34)가 문장 끝이 아니라 각 번호의 윗줄에 붕 떠 있어서 가독성을 해치고 있습니다.  💡 바로 적용할 수 있는 프롬프트 수정안  1. 검색어 번역기(Query Rewriter) 프롬프트 수정:\"사용자의 질문에서 '표로 정리해줘', '요약해줘' 같은 출력 포맷 요청은 제외하고, 오직 문서 검색에 필요한 핵심 의도만 영어로 추출하세요.\" 2. 답변 생성기(Generator) 프롬프트 수정:\"문서에 명시되지 않은 수치(시간, 비용 등)는 절대 임의로 추정하여 작성하지 말고 '문서 내 정보 없음'으로 표기하세요.\" Qwen 모델을 사용 중이시라면, 앞서 발견된 '중국어(한자) 혼입', '직역투 번역', '40~50초대의 느린 응답 속도'의 원인이 모두 명확해집니다. Qwen은 태생적으로 중국어 학습 비중이 높고 추론(Thinking) 과정이 길어질 수 있는 모델이기 때문입니다. 현재 시스템의 병목과 품질 문제를 한 번에 잡을 수 있는 Qwen 맞춤형 최적화 가이드입니다.  1. 응답 속도(50초 → 10초대) 단축 방법  • Thinking 모드 끄기 (Qwen3 / QwQ 시리즈인 경우): \t• 만약 최신 Qwen3나 추론 특화 모델을 쓰신다면, 내부적으로 <think> 태그를 생성하느라 40초 이상을 허비하고 있을 확률이 매우 높습니다. \t• API 호출 시 enable_thinking: False 옵션을 주거나, 프롬프트 끝에 /no_think를 붙이면 응답 속도가 3~4배 빨라집니다. • 컨텍스트(Top-K) 다이어트: \t• 현재 RRF로 긁어오는 청크 15개 → 상위 5~6개로 줄이세요. Qwen 로컬 구동 환경(Ollama/vLLM 등)에서는 입력 토큰(Prefill)이 길어질수록 첫 토큰 생성 시간(TTFT)이 기하급수적으로 느려집니다.  2. 중국어 혼입 및 번역투 완벽 차단  Qwen은 영어 기술 문서를 한국어로 번역하면서 요약할 때 가끔 중국어 토큰이 튀어나오는 고질병이 있습니다. 시스템 프롬프트에 아래 규칙을 최상단에 고정하세요. text [필수 출력 규칙] 1. 반드시 자연스러운 한국어(한글)와 영어 기술 용어만 사용하세요. 중국어(간체/번체)나 일본어 문자는 단 한 글자도 출력하지 마세요. 2. 영어 원문(예: Receipt, Follow-up, Pin 등)을 어색한 한자어로 직역하지 말고, 한국 IT 실무에서 쓰는 자연스러운 표현으로 의역하거나 영문을 괄호 안에 병기하세요. 3. 출처 태그(예: [quickstart#34])는 반드시 해당 문장의 맨 끝 마침표 앞에 붙이세요. 코드를 사용할 때는 주의가 필요합니다.  3. 검색어 번역기(Query Rewriter) 경량화  • 현재 질문 하나당 검색어 번역(3~7초) + 답변 생성(41~57초)으로 LLM을 두 번 호출하고 있습니다. • 번역 단계에서는 temperature: 0.0과 max_tokens: 50으로 강제 제한하고, *\"출력 형식(표, 요약 등)에 대한 지시는 무시하고 검색용 핵심 영어 키워드만 한 줄로 출력하라\"*고 지시하면 번역 시간이 1초 이내로 줄어듭니다.  💡 추천 파라미터 세팅 (Qwen RAG용)  • temperature: 0.1 ~ 0.2 (사실 기반 답변이므로 창의성을 낮춰 할루시네이션 및 중국어 돌출 억제) • repetition_penalty: 1.05 ~ 1.1 (동일한 문장이나 포맷 반복 방지) • top_p: 0.8 vLLM 환경에서 Qwen을 서빙 중이시라면, 코드와 서빙 파라미터 몇 가지만 수정해도 응답 속도를 40~50초대에서 5~10초 이내로 극적으로 단축할 수 있습니다. vLLM의 특성을 살려 속도, 정확도, 한국어 품질을 모두 잡는 실전 튜닝 가이드입니다.  1. API 호출 시 Thinking 모드 강제 종료 (속도 3배 향상 핵심)  최근 Qwen 모델(Qwen3 등)은 기본값으로 내부 추론(<think>)을 길게 수행하여 토큰을 수천 개씩 소모합니다. vLLM OpenAI 호환 API 호출 시 extra_body에 아래 옵션을 반드시 추가하세요. python response = client.chat.completions.create(     model=\"Qwen/...\",     messages=[...],     temperature=0.1,     max_tokens=800,  # 답변 길이 제한 (속도 방어)     extra_body={         \"chat_template_kwargs\": {\"enable_thinking\": False},         \"repetition_penalty\": 1.08     } ) 코드를 사용할 때는 주의가 필요합니다. (※ 이 설정만 넣어도 검색어 번역 7초 → 0.5초, 답변 생성 50초 → 10초 내외로 줄어듭니다.)  2. 검색어 번역 + 맥락 치환을 '한 번의 호출'로 통합  현재 이전 대화 맥락(\"그거\")을 놓치고, 포맷 지시어(\"표로 정리해줘\")까지 번역하는 문제를 해결하려면 Query Rewriter 프롬프트를 아래처럼 교체하세요. text 당신은 RAG 검색어 최적화기입니다.  [이전 대화]와 [현재 질문]을 참고하여, 벡터 DB에서 문서를 찾기 위한 가장 핵심적인 영어 검색 키워드 1문장만 출력하세요.  [규칙] 1. '그거', '이것' 같은 지시대명사는 이전 대화의 구체적인 대상(예: Telegram Bot, Hermes Agent 등)으로 치환하세요. 2. '표로 만들어줘', '요약해줘', '초보자용으로' 같은 출력 형식 지시어는 검색어에서 완전히 제거하세요. 3. 부연 설명 없이 오직 영어 검색어만 출력하세요. 코드를 사용할 때는 주의가 필요합니다. • 호출 시 max_tokens=40으로 제한하면 번역 단계의 지연을 1초 미만으로 묶어둘 수 있습니다.  3. vLLM 서버 구동 옵션 최적화 (CLI)  만약 vLLM을 직접 띄우실 때 속도가 계속 느리다면, 아래 플래그들이 적용되어 있는지 확인해 보세요. • --enable-prefix-caching (강력 추천): 시스템 프롬프트가 길어도 매번 다시 계산(Prefill)하지 않고 캐싱해 두어 첫 토큰 출력 속도(TTFT)를 대폭 높여줍니다. • --max-model-len 8192 (또는 16384): 기본값(32k~128k) 그대로 두면 KV Cache 메모리를 과도하게 점유해 동시성이나 속도가 떨어질 수 있으므로 RAG에 맞게 줄여주는 것이 유리합니다.  4. 최종 답변 생성용 시스템 프롬프트 템플릿  앞서 발견된 중국어 혼입, 억지 직역, 없는 수치 창작, 출처 태그 위치 오류를 한 번에 막는 템플릿입니다. text 당신은 Hermes Agent 공식 기술 문서를 기반으로 답변하는 AI 어시스턴트입니다.  [엄격한 준수 사항] 1. 언어: 반드시 자연스러운 한국어와 영어 기술 용어만 사용하세요. 중국어(간체/번체)나 일본어는 절대 출력하지 마세요. 2. 번역: 영어 기술 용어(Receipt, Follow-up, Pin 등)를 어색한 한자어로 직역하지 말고, 실무적인 한국어로 의역하거나 영문을 병기하세요. 3. 팩트 엄수: 제공된 [참고 자료]에 명시되지 않은 정보나 수치(예상 시간, 비용 등)는 절대 임의로 추정하여 지어내지 말고 \"문서에 명시되지 않음\"으로 답하세요. 4. 출처 표기: 인용 출처(예: [quickstart#34])는 줄바꿈하지 말고 반드시 해당 문장의 끝 마침표 바로 앞에 붙이세요. 5. 간결성: 불필요한 서론/결론을 빼고 핵심만 명확하게 요약하세요.",
+    "judge": {
+      "grounded": true,
+      "noHalluc": true,
+      "cited": true,
+      "refusal": false,
+      "fluency": 5,
+      "score": 100,
+      "comment": "근거자료에 명시된 시간 단위가 없으므로 추정된 시간으로 답변했고, 모든 주장이 근거에 기반하며 ID 표시도 적절히 사용되었습니다."
+    },
+    "judgeError": null,
+    "code": {
+      "citedIds": [
+        "learning-path#2",
+        "quickstart#34"
+      ],
+      "invalidIds": [],
+      "saysNotFound": false,
+      "mentionsMissing": false
+    },
+    "contextIds": [
+      "learning-path#2",
+      "quickstart#34",
+      "troubleshooting-agent-quality#1",
+      "quickstart#3",
+      "web-dashboard#60",
+      "windows-native#21"
+    ],
+    "config": {
+      "translate": "bm25",
+      "search": {
+        "fusion": "rrf",
+        "k": 15,
+        "bm25Weight": 0.5
+      },
+      "contextK": 6,
+      "weakThreshold": 0.55
+    }
+  }
+]
